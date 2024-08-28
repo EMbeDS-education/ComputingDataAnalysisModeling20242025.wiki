@@ -1,0 +1,20 @@
+This website collects materials from courses on __*Computing, Data Analysis and Modeling*__ offered at the Sant'Anna School of Advanced Studies by [L'EMbeDS](https://www.santannapisa.it/en/department-excellence/embeds) members for the academic year 2024/2025
+
+These courses provide skills and notions critical for the research promoted by [L'EMbeDS](https://www.santannapisa.it/en/department-excellence/embeds).
+
+Target audience:
+- The principal target audience for these courses are the allievi ordinari of the Sant’Anna School. However, the courses are open to all interested students – including BS and MSc level students from other academic institutions in the Pisa area.
+- A parallel and crucial target are students from doctoral programs (internal or external to the School) who may benefit from any or all of the content being offered – depending on their background and research interest. An example of internal doctoral program is the [PhD in Economics](https://www.santannapisa.it/it/formazione/international-doctoral-programme-economics). Example of external doctoral programs are the [Italian National PhD in AI for Society](https://phd-ai-society.di.unipi.it/)
+
+For further information on single courses, please follow the links in the right-sidebar
+
+
+
+---
+## Disclaimer:
+* Allievi Ordinari of the SSSA School should attend courses in presence unless explicitly justified (e.g., if abroad due to Erasmus)
+* We will offer SLLD and PDAI in blended mode with students attending
+  * In presence, in reserved classrooms (see General Calendar)
+  * Remotely, using WebEx or Teams (as needed)
+* Please find more information in the specific page of each course
+
