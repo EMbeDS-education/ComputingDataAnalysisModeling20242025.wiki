@@ -1,5 +1,7 @@
 > THIS IS A TEMPLATE CONTAINING INCOMPLETE/OLD INFORMATION. IT WILL BE UPDATED LATER ON
 
+---
+
 This is the home page of the course **ISE: Introduction to Search Engines**.
 
 Please use the right-sidebar to navigate the pages of interest.
