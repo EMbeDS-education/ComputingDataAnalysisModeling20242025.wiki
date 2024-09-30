@@ -48,13 +48,13 @@ __PDAI 1__
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-|1 |MON 06/11/23| 15:00-17:00 2 hours| Introduction <br> Console I/O & Variables | Centrale, Aula 3|
-|2 |THU 09/11/23| 16:00-19:00, 3 hours| Data types & operations | Via Maffi, Aula 4|
-|3 |~~FRI 17/11/23~~<br>THU 16/11/23| ~~14:00-17:00~~, 3 hours<br>15:30-18:30| Collections & First taste of plots | ~~Via Maffi, Aula 3~~<br>Centrale, Aula Magna storica|
-|4 |MON 20/11/23| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Centrale, Aula Magna storica|
-|5 |FRI 24/11/23| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Centrale, Aula 3|
-|6 |MON 27/11/23| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
-|7 |THU 30/11/23| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
+|1 |Tue 05/11/24| 15:00-17:00 2 hours| Introduction <br> Console I/O & Variables | Centrale, Aula 3|
+|2 |THU 07/11/24| 15:00-18:00, 3 hours| Data types & operations | Via Maffi, Aula 4|
+|3 |MON 11/11/24| 14:00-17:00, 3 hours| Collections & First taste of plots | ~~Via Maffi, Aula 3~~<br>Centrale, Aula Magna storica|
+|4 |FRI 15/11/24| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Centrale, Aula Magna storica|
+|5 |MON 18/11/24| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Centrale, Aula 3|
+|6 |FRI 22/11/23| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
+|7 |WED 27/11/24| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
 
 
 __PDAI 2__
