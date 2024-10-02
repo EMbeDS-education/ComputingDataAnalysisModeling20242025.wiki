@@ -1,4 +1,4 @@
-This is the home page of the course **SISS: Statistical Inference for the Social Sciences**.
+This is the home page of the course **ASM: Applied Statistical Modeling**.
 
 Please use the right-sidebar to navigate the pages of interest.
 
