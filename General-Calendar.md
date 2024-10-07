@@ -49,26 +49,26 @@ __PDAI 1__
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
 |1 |Tue 05/11/24| 15:00-17:00 2 hours| Introduction <br> Console I/O & Variables | Centrale, Aula 3|
-|2 |THU 07/11/24| 15:00-18:00, 3 hours| Data types & operations | Via Maffi, Aula 4|
-|3 |MON 11/11/24| 14:00-17:00, 3 hours| Collections & First taste of plots | Via Maffi, Aula 3|
-|4 |FRI 15/11/24| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Centrale, Aula Magna storica|
-|5 |MON 18/11/24| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Centrale, Aula 3|
-|6 |FRI 22/11/24| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
+|2 |THU 07/11/24| 15:00-18:00, 3 hours| Data types & operations | Boyl, Talento all'opera|
+|3 |MON 11/11/24| 14:00-17:00, 3 hours| Collections & First taste of plots | Sede centrale, Aula Magna|
+|4 |FRI 15/11/24| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Boyl, Talento all'opera|
+|5 |MON 18/11/24| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Centrale, Aula Magna|
+|6 |FRI 22/11/24| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Boyl, Talento all'opera|
 |7 |WED 27/11/24| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
 
 
-__PDAI 2__
+__PDAI PM__
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-|1|Mon 05/02/24|  14:00-16:00|Intro & Libraries for Data Manipulation (NumPy)|Via Maffi, Aula L'EMbeDS|
-|2|Fri 09/02/24|  14:00-16:00|Libraries for Data Manipulation (Pandas 1) &<br> Application to financial and COVID data |Via Maffi, Aula L'EMbeDS|
-|3|Mon 12/02/24|  14:00-17:00|Libraries for Data Manipulation (Pandas 2) &<br> EDA on Titanic & Assignments|Via Maffi, Aula L'EMbeDS|
-|4|Fri 16/02/24|  14:00-17:00|Pre-processing & EDA & Project work|Via Maffi, Aula L'EMbeDS|
-|5|Mon 19/02/24|  14:00-17:00|Unsupervised ML & Project work |Via Maffi, Aula L'EMbeDS|
-|6|Fri 23/02/24|  14:00-17:00|Supervised ML & Project work    |Via Maffi, Aula L'EMbeDS|
-|7|Mon 26/02/24|  14:00-16:00|Research-driven 1: KNIME Graphical Programming Language |Via Maffi, Aula L'EMbeDS|
-|8|Wed 28/02/24|  14:00-16:00|Research-driven 2: Process-oriented Data Science |Via Maffi, Aula L'EMbeDS|
+|1|Mon 05/02/24|  14:00-16:00|Introduction to Process-oriented Data Science |Via Maffi, Aula L'EMbeDS|
+|2|Fri 09/02/24|  14:00-16:00|TBD Libraries for Data Manipulation (Pandas 1) &<br> Application to financial and COVID data |Via Maffi, Aula L'EMbeDS|
+|3|Mon 12/02/24|  14:00-17:00|TBD Libraries for Data Manipulation (Pandas 2) &<br> EDA on Titanic & Assignments|Via Maffi, Aula L'EMbeDS|
+|4|Fri 16/02/24|  14:00-17:00|TBD Pre-processing & EDA & Project work|Via Maffi, Aula L'EMbeDS|
+|5|Mon 19/02/24|  14:00-17:00|TBD Unsupervised ML & Project work |Via Maffi, Aula L'EMbeDS|
+|6|Fri 23/02/24|  14:00-17:00|TBD Supervised ML & Project work    |Via Maffi, Aula L'EMbeDS|
+|7|Mon 26/02/24|  14:00-16:00|TBD Research-driven 1: KNIME Graphical Programming Language |Via Maffi, Aula L'EMbeDS|
+|8|Wed 28/02/24|  14:00-16:00|TBD  |Via Maffi, Aula L'EMbeDS|
  
 
 ## __SLLD__
