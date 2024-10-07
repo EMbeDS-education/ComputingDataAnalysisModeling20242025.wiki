@@ -53,7 +53,7 @@ __PDAI 1__
 |3 |MON 11/11/24| 14:00-17:00, 3 hours| Collections & First taste of plots | Via Maffi, Aula 3|
 |4 |FRI 15/11/24| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Centrale, Aula Magna storica|
 |5 |MON 18/11/24| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Centrale, Aula 3|
-|6 |FRI 22/11/23| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
+|6 |FRI 22/11/24| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Centrale, Aula 3|
 |7 |WED 27/11/24| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3|
 
 
