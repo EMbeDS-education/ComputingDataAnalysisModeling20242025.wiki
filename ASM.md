@@ -4,24 +4,12 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Instructors**: 
 - Chiara Seghieri (chiara.seghieri@santannapisa.it), 
-- Costanza Tortu
- 
-**Language**: Italian
+- Claudio Mazzi (claudio.mazzi@santannapisa.it) 
+**Language**: English
 
-**Duration**: 20h, TBD, Fall, 2023.
+**Duration**: 20h, 14.11.2024 - 11.12.2024.
 
-**Description**:  This course will provide a review of the basic elements of statistical inference as
-applied to realistic problems and real data -- integrating the presentation of statistical theory with
-practice in data processing and analysis using the STATA Software. An introduction to the R software will be also provided. 
-The content will include topics selected from the following areas:
-
-- Planning a quantitative research study &amp; descriptive statistics
-- Point estimates, confidence intervals and hypothesis testing
-- Linear regression
-- Introduction to the Generalized Linear Model with binary outcome
-
-Compared to traditional courses on Statistics, this course will provide a practically oriented approach to
-learning with a focus on interpretation of statistical results.
+**Description**:  This course provides a comprehensive introduction to statistical modeling techniques, focusing on linear and generalized linear models (GLMs). The course begins with the fundamentals of linear regression, including estimation methods and diagnostic techniques, followed by discussions on interpreting binary, categorical, and interaction terms. It then covers a range of GLMs, such as logit, probit, and Poisson models, as well as advanced topics like multinomial and conditional logit. Students will also explore multilevel models for analyzing hierarchical data. The course includes practical applications through exercises with R, enabling students to develop hands-on experience with real-world data.
 
 **Materials**: Statistics / David Freedman Robert Pisani (et Al.), a copy is available at the Sant’Anna
 library.<br/>
@@ -30,8 +18,16 @@ Slides and other support materials for this course will be made available throug
 
 **Attendance**:
 We expect lectures and Practicum sessions to be held in presence.
-Room: Via Maffi, Aula L'EMbeDS.
 
+**Calendar**:
+Date  | Time  | Topic (may change according to   pace of classes)               | Location
+14/11 | 15-17 | Introduction to the course and to linear regression             | Sede Centrale aula 5
+19/11 | 14-17 | Linear regression:model diagnostics, multiple linear regression | Palazzo Alliata aula 1
+25/11 | 17-20 | GLM introduction, logit model                                   | Maffi aula 2
+29/11 | 14-17 | Probit model, ordinal logit and probit                          | Sede Centrale aula 2
+03/12 | 17-20 | Poisson regression and other GLMs                               | palazzo Alliata aula 1
+09/12 | 14-17 | Random effect models                                            | Palazzo Alliata aula 1
+11/12 | 14-17 | Recap and applications                                          | Sede Centrale aula 4
 
 **Prerequisites**: A working knowledge of probability and descriptive statistics.
 
