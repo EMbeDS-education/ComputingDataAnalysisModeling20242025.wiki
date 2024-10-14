@@ -5,6 +5,7 @@ Please use the right-sidebar to navigate the pages of interest.
 **Instructors**: 
 - Chiara Seghieri (chiara.seghieri@santannapisa.it), 
 - Claudio Mazzi (claudio.mazzi@santannapisa.it) 
+
 **Language**: English
 
 **Duration**: 20h, 14.11.2024 - 11.12.2024.
