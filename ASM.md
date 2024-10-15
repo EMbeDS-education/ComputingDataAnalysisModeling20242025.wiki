@@ -3,7 +3,7 @@ This is the home page of the course **ASM: Applied Statistical Modeling**.
 Please use the right-sidebar to navigate the pages of interest.
 
 **Instructors**: 
-- Chiara Seghieri (chiara.seghieri@santannapisa.it), 
+- Prof.ssa Chiara Seghieri (chiara.seghieri@santannapisa.it), 
 - Claudio Mazzi (claudio.mazzi@santannapisa.it) 
 
 **Language**: English
