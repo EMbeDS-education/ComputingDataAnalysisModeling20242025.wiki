@@ -52,10 +52,9 @@ __PDAI 1__
 |2 |FRI 15/11/24| 15:00-18:00, 3 hours| Data types & operations | Boyl, Talento all'opera|
 |3 |MON 18/11/24| 14:00-17:00, 3 hours| Collections & First taste of plots | Sede centrale, Aula Magna|
 |4 |FRI 22/11/24| 14:00-17:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Boyl, Talento all'opera|
-|5 |WED 27/11/24| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Sede centrale, Aula Magna |
-|6 |THU 28/11/24| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Boyl, Sala musica|
-|7 |FRI 29/11/24| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Boyl, Talento all'opera|
-
+|5 |WED 27/11/24| 14:00-17:00, 3 hours| Functions <br> Creation of wordclouds from online news | Sede centrale, Aula 3 |
+|6 |THU 28/11/24| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Maffi, Aula 14|
+|7 |FRI 29/11/24| 14:00-17:00, 3 hours| Brief intro to <br> Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Maffi, Aula 14 |
 
 
 __PDAI PM__
