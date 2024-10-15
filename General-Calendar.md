@@ -25,17 +25,16 @@ ASM: Applied Statistical Modeling. Chiara Seghieri and Claudio Mazzi, 20h
 
 This course provides a review of the elements of statistical inference, applied to real-world data. Compared to traditional courses on Statistics, this course provides a practice-oriented approach: the course intends to present statistical methodologies while applying them in the analysis of real-world data, with a particular focus on the interpretation of results. The course will be held in italian.
 
-| Class| Date | Time  | Topic (may change according to pace of classes)     |   Location |
-|---|---|---|---|---|
-|1 | 07/11/23| 14:00-17:00| Fundamentals of Statistical Inference | Via Maffi, Aula 3 L'EMbeDS|
-|2 | 09/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (A)| Via Maffi, Aula 3 L'EMbeDS|
-|3 | 14/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (B)| Via Maffi, Aula 3 L'EMbeDS|
-|4 | 16/11/23| 15:00-17:00| Point Estimates and Confidence Intervals (C) | Via Maffi, Aula 2 DAF|
-|5 | 23/11/23| 15:00-17:00| Hypotheses Testing | Via Maffi, Aula 3 L'EMbeDS|
-|6 | 28/11/23| 14:00-17:00| Linear Regression (A) | Via Maffi, Aula 3 L'EMbeDS|
-|7 | 04/12/23| 15:00-17:00| Linear Regression (B) | Via Maffi, Aula 3 L'EMbeDS|
-|8 | 11/12/23| 15:00-17:00| Generalized Linear Models (A) | Via Maffi, Aula 3 L'EMbeDS|
-|9 | 12/12/23| 15:00-17:00| Generalized Linear Models (B)  | Via Maffi, Aula 4 DAF|
+** ASM Calendar**:
+| Date   | Time   | Topic (may change according to pace of classes)                              | Location           |
+|--------|--------|------------------------------------------------------------------------------|--------------------|
+| 14/11  | 15-17  | Introduction to the course and to linear regression                          | Centrale, Aula 5   |
+| 19/11  | 14-17  | Linear regression: model diagnostics, multiple linear regression              | Alliata, Aula 1    |
+| 25/11  | 17-20  | GLM introduction, logit model                                                | Maffi, Aula 2      |
+| 29/11  | 14-17  | Probit model, ordinal logit and probit                                       | Centrale, Aula 2   |
+| 3/12   | 17-20  | Poisson regression and other GLMs                                            | Alliata, Aula 1    |
+| 9/12   | 14-17  | Random effect models                                                         | Alliata, Aula 1    |
+| 11/12  | 14-17  | Recap and applications                                                       | Centrale, Aula 4   |
 
 ## __PDAI__
 
