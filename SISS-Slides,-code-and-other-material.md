@@ -1,5 +1,5 @@
 ### Class 1-2: 
-* [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/tree/19f7b02d3ca0318a4db9096e480a85e01736f76d/SISS)
+* [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/8126a9701fcd3c0c996511fa1f3a18bb2284db1d/ASM/Linear%20Regression_lesson1_2.pdf)
 
 * Exercise on R: 
     * [Walmart Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/Walmart_Sales.csv) 
