@@ -8,19 +8,26 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Language**: English
 
-**Duration**: 20h, 14.11.2024 - 11.12.2024.
+**Duration**: Nov-Dec 2024, 20h.
 
-**Description**:  This course provides a comprehensive introduction to statistical modeling techniques, focusing on linear and generalized linear models (GLMs). The course begins with the fundamentals of linear regression, including estimation methods and diagnostic techniques, followed by discussions on interpreting binary, categorical, and interaction terms. It then covers a range of GLMs, such as logit, probit, and Poisson models, as well as advanced topics like multinomial and conditional logit. Students will also explore multilevel models for analyzing hierarchical data. The course includes practical applications through exercises with R, enabling students to develop hands-on experience with real-world data.
+**Description**:  
+The course aims at providing students with methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software. The course focuses on linear regression, generalized linear models for binary, ordinal, and count responses, and multilevel models.
+The course assumes prior knowledge of the foundations of Probability and Inferential Statistics (point estimates, confidence intervals, and hypothesis testing).
 
-**Materials**: Statistics / David Freedman Robert Pisani (et Al.), a copy is available at the Sant’Anna
+**Materials**: 
+Statistics / David Freedman Robert Pisani (et Al.), a copy is available at the Sant’Anna
 library.<br/>
 Lohr, S. L. (2021). Sampling: design and analysis. Chapman and Hall/CRC.<br/>
+James, Gareth, et al. An introduction to statistical learning. Vol. 112. New York: springer, 2013.
 Slides and other support materials for this course will be made available through this repository; see links in the right-sidebar.
 
 **Attendance**:
-We expect lectures and Practicum sessions to be held in presence.
+We expect lectures and practicum sessions to be held in presence.
 
-**Calendar**:
+**Evaluation**
+Evaluation will be based on oral examination from group project work.
+
+**Calendar and Syllabus**:
 | Date   | Time   | Topic (may change according to pace of classes)                              | Location           |
 |--------|--------|------------------------------------------------------------------------------|--------------------|
 | 14/11  | 15-17  | Introduction to the course and to linear regression                          | Centrale, Aula 5   |
