@@ -1,6 +1,6 @@
 # Overview
 
-> THIS IS A TEMPLATE PAGE WITH OLD INFORMATION. IT WILL BE POPULATED LATER ON
+
 
 ---
 
@@ -59,6 +59,8 @@ __PDAI 1__
 
 
 __PDAI PM__
+
+> The calendar of PDAI PM IS A TEMPLATE. IT WILL BE POPULATED LATER ON
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
