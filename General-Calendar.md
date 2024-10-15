@@ -25,7 +25,8 @@ ASM: Applied Statistical Modeling. Chiara Seghieri and Claudio Mazzi, 20h
 
 This course provides a review of the elements of statistical inference, applied to real-world data. Compared to traditional courses on Statistics, this course provides a practice-oriented approach: the course intends to present statistical methodologies while applying them in the analysis of real-world data, with a particular focus on the interpretation of results. The course will be held in English.
 
-** ASM Calendar**:
+__ASM Calendar:__
+
 | Date   | Time   | Topic (may change according to pace of classes)                              | Location           |
 |--------|--------|------------------------------------------------------------------------------|--------------------|
 | 14/11  | 15-17  | Introduction to the course and to linear regression                          | Centrale, Aula 5   |
