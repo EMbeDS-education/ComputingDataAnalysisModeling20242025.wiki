@@ -10,15 +10,13 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Duration**: Nov-Dec 2024, 20h.
 
-**Description**:  
-The course aims at providing students with methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software. The course focuses on linear regression, generalized linear models for binary, ordinal, and count responses, and multilevel models.
+**Description**: The course aims at providing students with methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software. The course focuses on linear regression, generalized linear models for binary, ordinal, and count responses, and multilevel models.
 The course assumes prior knowledge of the foundations of Probability and Inferential Statistics (point estimates, confidence intervals, and hypothesis testing).
 
-**Materials**: 
-Statistics / David Freedman Robert Pisani (et Al.), a copy is available at the Sant’Anna
+**Materials**: 1)Statistics / David Freedman Robert Pisani (et Al.), a copy is available at the Sant’Anna
 library.<br/>
-Lohr, S. L. (2021). Sampling: design and analysis. Chapman and Hall/CRC.<br/>
-James, Gareth, et al. An introduction to statistical learning. Vol. 112. New York: springer, 2013.
+2)Lohr, S. L. (2021). Sampling: design and analysis. Chapman and Hall/CRC.<br/>
+3)James, Gareth, et al. An introduction to statistical learning. Vol. 112. New York: springer, 2013.
 Slides and other support materials for this course will be made available through this repository; see links in the right-sidebar.
 
 **Attendance**:
