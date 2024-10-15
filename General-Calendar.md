@@ -18,9 +18,9 @@ The general calendar of the courses __is provided below__ (or will be made avail
 
 # Tentative preliminary schedule
 
-## __SISS__
+## __ASM__
 
-SISS: Statistical Inference for the Social Sciences. Chiara Seghieri and Costanza Tortù, 20h
+ASM: Applied Statistical Modeling. Chiara Seghieri and Claudio Mazzi, 20h
 - First semester, 20h (lectures and practicum), 4 weeks.
 
 This course provides a review of the elements of statistical inference, applied to real-world data. Compared to traditional courses on Statistics, this course provides a practice-oriented approach: the course intends to present statistical methodologies while applying them in the analysis of real-world data, with a particular focus on the interpretation of results. The course will be held in italian.
