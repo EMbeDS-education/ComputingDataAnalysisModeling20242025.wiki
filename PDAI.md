@@ -30,15 +30,23 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 **Duration**: Module 1 20h, Fall, 2023; Module 2 20h, Spring, 2024.
 
 ### Description 
-This course will provide a well-structured introduction to (object-oriented) programming with applications to data processing and Artificial Intelligence. The content is structured in two modules that the students can attend in different years. The course uses python as reference language. 
+This course is structured in three modules (PDAI1, PDAI2-ML, PDAI2-PM) that students can attend in different years. 
+PDAI1 is offered each year, while the other two alternate. PDAI1 is preparatory to the other two, which can be taken independently of each other.
+
+The course provides a well-structured introduction to the fundamentals of (object-oriented) programming (PDAI1), data processing and artificial intelligence (PDAI2), and process-oriented data science (process mining, PDAI-PM).
+The course will focus on how to create good quality software (PDAI1), on how to carry out good quality data analysis and artificial intelligence projects (PDAI2), and on research-oriented aspects related to process-oriented data science, in particular on process mining, where the aim is to analyse and optimise the data-generating process (PDAI-PM).
+The student who has achieved the course objectives will gain an understanding of the problems and tasks related to structured programming, data analysis and machine learning in order to be able to make informed decisions. The student will be able to write Python programmes of various kinds, with a focus on complex data analysis and AI tasks, and process mining.
 
 - **Module 1** introduces students to the fundamental principles of structured programming, with basic applications to data processing. It starts from basic notions of programming (variables, data types, collections, control & repetition structures, functions & modules), and progresses to basic data processing functionalities (loading, manipulation, and visualization of CSV data).
 
-- **Module 2** introduces students to the components of typical data analysis processes and machine learning pipelines. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas, Seaborn, scikit-learn) with simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer, including aspects of data preprocessing, dimensionality reduction, clustering, and classification. The course will conclude with one research-driven topics like process-oriented data science ([Process Mining](https://pm4py.fit.fraunhofer.de/)).
+- **Module 2-ML** introduces students to the components of typical data analysis processes and machine learning pipelines. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas, Seaborn, scikit-learn) with simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer, including aspects of data preprocessing, dimensionality reduction, clustering, and classification. The course will conclude with one research-driven topics like process-oriented data science ([Process Mining](https://pm4py.fit.fraunhofer.de/)).
 
-A student who has met the objectives of the course will acquire an understanding of the issues and tasks involved in structured computer programming, data analysis, and machine learning so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
+- **Module 2-PM** introduces students to recent data-driven techniques where the main component is the process that generated the data (the data generating process). This is a particularly hot topic, with many companies and researchers involved (see, e.g., the list of industrial that sponsored the reference conference in 2023 https://icpmconference.org/2023/sponsor-and-exhibition/). We will consider techniques known as Process Mining, in which logs generated during the execution of a process (e.g., an industrial production process, business processes, social system 'processes') are used to infer the structure of the process. Questions of interest are, e.g.: What is the actual process being executed? Are there possibilities for improvement? Does the actual process conform to the intended reference process? 
 
-**Prerequisites**: No prerequisites for Module 1, while Module 2 requires knowledge on computer programming obtained attending Module 1. 
+
+A student who has met the objectives of the course will acquire an understanding of the issues and tasks involved in structured computer programming, data analysis, machine learning and process mining, so to be able to make informed decisions. The student will be able to write complex Python programs of various nature, with a focus on complex data analysis tasks like machine learning and process mining.
+
+**Prerequisites**: No prerequisites for Module 1, while Modules 2 require knowledge on computer programming obtained attending Module 1. 
 
 ### Materials
 The course makes extensive use of online repositories and game-based e-learning platforms to
@@ -52,6 +60,7 @@ Suggested books are
 - Learning Python, M. Lutz
 - Python for Data Analysis, W. McKinney
 - Statistics and Machine Learning in Python, E.Duchesnay, T.Löfstedt, F.Younes
+- Process Mining: Data Science in Action, W. van der Aalst
 
 We will employ **Pyhton** as the programming language and statistical software of choice for the course. 
 - Please visit the _setup your machine_ entry on the right sidebar
@@ -60,7 +69,8 @@ We will employ **Pyhton** as the programming language and statistical software o
 ### Evaluation
 Students can attend single modules, therefore there will be an evaluation for each module. 
 - **Module 1**: Evaluation will be based on individual oral examinations on the topics covered in the course, starting from the students' solutions to the weekly assignments.
-- **Module 2**: Evaluation will be based on oral examinations, starting from group project work and written reports to be held/handed in at the end of the course. Each group will use a given dataset (or propose one of interest) and apply to it techniques described during the course. The project report consists of a jupyterlab notebook as those used by the lecturers.
+- **Module 2-ML**: Evaluation will be based on oral examinations, starting from group project work and written reports to be held/handed in at the end of the course. Each group will use a given dataset (or propose one of interest) and apply to it techniques described during the course. The project report consists of a jupyterlab notebook as those used by the lecturers.
+- **Module 2-PM**: To be decided.
 
 **Attendance**: The course will be given in blended mode using 
 - the rooms specified in the general calendar 
