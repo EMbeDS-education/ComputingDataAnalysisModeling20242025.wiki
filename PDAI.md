@@ -22,12 +22,10 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Former co-lecturer**: Daniele Licari. 
 - Daniele co-designed these courses and has been co-lecturer until leaving Sant'Anna
-
-**Teaching Assistant**: Sima Sarv Ahrabi (Sima.SarvAhrabi@santannapisa.it)
  
 **Language**: English
 
-**Duration**: Module 1 20h, Fall, 2023; Module 2 20h, Spring, 2024.
+**Duration**: Module 1 20h, Nov, 2024; Module 2 20h, Feb-Mar, 2025.
 
 ### Description 
 This course is structured in three modules (PDAI1, PDAI2-ML, PDAI2-PM) that students can attend in different years. 
