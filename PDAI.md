@@ -31,8 +31,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 This course is structured in three modules (PDAI1, PDAI2-ML, PDAI2-PM) that students can attend in different years. 
 PDAI1 is offered each year, while the other two alternate. PDAI1 is preparatory to the other two, which can be taken independently of each other.
 
-The course provides a well-structured introduction to the fundamentals of (object-oriented) programming (PDAI1), data processing and artificial intelligence (PDAI2), and process-oriented data science (process mining, PDAI-PM).
-The course will focus on how to create good quality software (PDAI1), on how to carry out good quality data analysis and artificial intelligence projects (PDAI2), and on research-oriented aspects related to process-oriented data science, in particular on process mining, where the aim is to analyse and optimise the data-generating process (PDAI-PM).
+The course provides a well-structured introduction to the fundamentals of (object-oriented) programming (PDAI1), data processing and artificial intelligence (PDAI2-ML), and process-oriented data science (process mining, PDAI2-PM).
+The course will focus on how to create good quality software (PDAI1), on how to carry out good quality data analysis and artificial intelligence projects (PDAI2-ML), and on research-oriented aspects related to process-oriented data science, in particular on process mining, where the aim is to analyse and optimise the data-generating process (PDAI2-PM).
 The student who has achieved the course objectives will gain an understanding of the problems and tasks related to structured programming, data analysis and machine learning in order to be able to make informed decisions. The student will be able to write Python programmes of various kinds, with a focus on complex data analysis and AI tasks, and process mining.
 
 - **Module 1** introduces students to the fundamental principles of structured programming, with basic applications to data processing. It starts from basic notions of programming (variables, data types, collections, control & repetition structures, functions & modules), and progresses to basic data processing functionalities (loading, manipulation, and visualization of CSV data).
@@ -48,7 +48,7 @@ A student who has met the objectives of the course will acquire an understanding
 
 ### Materials
 The course makes extensive use of online repositories and game-based e-learning platforms to
-- [GitHub Wiki](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/wiki): collect and distribute slides, coding examples, datasets, and further course material
+- GitHub Wiki: collect and distribute slides, coding examples, datasets, and further course material
 - [Colab](https://colab.research.google.com/): distribute and automatically provide feedback for coding assignments
 - [Kahoot](https://kahoot.com/): perform online quizzes to monitor the learning process
 
