@@ -3,7 +3,7 @@ This is the home page of the courses **Programming and Data Analytics and AI**
 - **Module 2-ML**
 - **Module 2-PM**
 
-> Module 1 is held every year, in the fall
+> Module 1 is held every year, in the fall.<br/>
 > As regards modules 2, they alternate every year. The are held in the second semester (February-March)
 > - In 2023-2024: Module 2-PM
 > - __In 2024-2025: Module 2-PM__
