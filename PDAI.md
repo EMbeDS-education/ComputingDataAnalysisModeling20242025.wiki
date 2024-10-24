@@ -1,8 +1,15 @@
 This is the home page of the courses **Programming and Data Analytics and AI**
 - **Module 1**
-- **Module 2**
+- **Module 2-ML**
+- **Module 2-PM**
+
+> Module 1 is held every year, in the fall
+> As regards modules 2, they alternate every year. The are held 
+>  - In 
 
 The right-sidebar can be used to navigate pages related to the course, e.g., to consult the calendar, access example datasets, reserve a classroom seat and mark attendance, and retrieve slides, code and materials for our Lectures. 
+
+
 
 ***
 
