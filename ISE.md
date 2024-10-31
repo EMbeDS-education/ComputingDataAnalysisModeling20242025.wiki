@@ -16,10 +16,10 @@ Slides and other support materials for this course will be made available throug
 
 **Attendance**:
 We expect lectures and Practicum sessions to be held **in presence**.
-Room: TBD
+
+**Room**: TBD
 
 
-**Prerequisites**: None
 
 
 
