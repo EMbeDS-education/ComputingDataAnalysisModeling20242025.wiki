@@ -9,7 +9,7 @@
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/CSIR-Slides,-code-and-other-material)
 ### [DMPD](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/DMPD)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/DMPD-Slides,-code-and-other-material)
-### [ISE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/ISE)
+### [ISE](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Introduction-to-Search-Engines)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/ISE-Slides,-code-and-other-material)
 ### [PDAI](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/PDAI)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/PDAI-Slides,-code-and-other-material)
