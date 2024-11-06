@@ -10,6 +10,8 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Duration**: Nov-Dec 2024, 20h.
 
+**NOTE**: The course has limited seats, potential students from the PhD in AI should send an email to Prof Seghieri ([chiara.seghieri@santannapisa.it](mailto:chiara.seghieri@santannapisa.it)) to register to the course.
+
 **Description**: The course aims at providing students with methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software. The course focuses on linear regression, generalized linear models for binary, ordinal, and count responses, and multilevel models.
 The course assumes prior knowledge of the foundations of Probability and Inferential Statistics (point estimates, confidence intervals, and hypothesis testing).
 
