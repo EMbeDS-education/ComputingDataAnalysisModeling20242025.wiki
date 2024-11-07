@@ -20,7 +20,9 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
-**Former co-lecturer**: Daniele Licari. 
+**Teaching Assistant**: Sima Sarv Ahrabi ([Sima.SarvAhrabi@santannapisa.it](mailto:Sima.SarvAhrabi@santannapisa.it))
+
+*Former co-lecturer*: Daniele Licari, now at Bank of Italy.
 - Daniele co-designed these courses and has been co-lecturer until leaving Sant'Anna
  
 **Language**: English
