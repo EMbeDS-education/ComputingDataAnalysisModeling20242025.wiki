@@ -7,7 +7,8 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 * Jupyter notebooks: 
     * [Console I/O and Variables](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)
-* Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/01ConsoleIOandVariables_Assignments.ipynb)
+* [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/assignments/01ConsoleIOandVariables_Assignments.ipynb) 
+ [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/01ConsoleIOandVariables_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/kahoot/PDAI_M1_1.xlsx)
 
 ### Class 2:
