@@ -19,6 +19,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 # SYLLABUS INFORMATION
 
 **Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
+
 **Co-lecturer**: Daniele Giachini (daniele.giachini@santannapisa.it) 
 - 1-hour digression on Agent-based models
 
