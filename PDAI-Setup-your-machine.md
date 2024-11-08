@@ -9,6 +9,9 @@ You have two options:
 > - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
 
 ## Install Visual Studio Code (Option 1)
+We suggest this option
+- Support for debugger and further advanced features!
+
 1. Visit the download page of Visual Studio Code https://code.visualstudio.com/Download
 1. Download and install the right distribution
 1. Open Visual Studio Code, 
