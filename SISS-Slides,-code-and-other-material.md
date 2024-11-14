@@ -1,5 +1,5 @@
 ### Class 1-2: 
-* [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/8126a9701fcd3c0c996511fa1f3a18bb2284db1d/ASM/Linear%20Regression_lesson1_2.pdf)
+* [Slides on Linear Regression]()
 
 * Exercise on R: 
     * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/1_2_Linear_Regression.pdf)
