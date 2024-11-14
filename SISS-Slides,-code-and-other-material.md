@@ -16,5 +16,5 @@
     * [Life expectancy Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/multinomial_logit_nation.csv) 
     * [GLM Toolkit]()
     * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_data.csv) 
-    * [Assignements](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/2_Ex_LogitProbit.R)
+    * [Assignements](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Ex_LogitProbit.R)
 : Commented R file to perform complete GLM Analysis on different databases.
