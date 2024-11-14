@@ -2,7 +2,7 @@
 * [Slides on general information about the course and introducing the theoretical background](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/1_Statistics_introduction.pdf)
 
 ### Class 1-2: 
-* [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/2_Linear Regression.pdf)
+* [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/2_Linear%Regression.pdf)
 
 * Exercise on R: 
     * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/1_2_Linear_Regression.pdf)
