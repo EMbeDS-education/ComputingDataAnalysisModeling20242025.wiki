@@ -1,5 +1,5 @@
 ### Class 1: Introduction
-* [Slides on general information about the course and introducing the theoretical background](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Statistics_introduction.pdf)
+* [Introduction to Applied Statistical Modelling](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Statistics_introduction.pdf): General information about the course, final exams, and introduction on the theoretical statistical background
 
 ### Class 1-2: 
 * [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Linear%20Regression.pdf)
