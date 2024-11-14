@@ -11,10 +11,10 @@
 * [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/8126a9701fcd3c0c996511fa1f3a18bb2284db1d/ASM/)
 
 * Exercise on R: 
-    * [Heart disease Database]() 
-    * [Wine quality Database]() 
-    * [Life expectancy Database]() 
+    * [Heart disease Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/heart.csv) 
+    * [Wine quality Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/wine_quality.csv) 
+    * [Life expectancy Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/multinomial_logit_nation.csv) 
     * [GLM Toolkit]()
-    * [Spotify Database for assignment]() 
-    * [Assignements]()
+    * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_data.csv) 
+    * [Assignements](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/2_Ex_LogitProbit.R)
 : Commented R file to perform complete GLM Analysis on different databases.
