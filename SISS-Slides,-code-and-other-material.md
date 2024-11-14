@@ -1,5 +1,5 @@
 ### Class 1: Introduction
-* Slides on general information about the course and introducing the theoretical background  
+* Slides on general information about the course and introducing the theoretical background()
 
 ### Class 1-2: 
 * [Slides on Linear Regression]()
