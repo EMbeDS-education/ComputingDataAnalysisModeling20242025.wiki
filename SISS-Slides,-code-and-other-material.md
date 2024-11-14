@@ -15,6 +15,6 @@
     * [Wine quality Database]() 
     * [Life expectancy Database]() 
     * [GLM Toolkit]()
-    * [Database directory for assignment]() 
+    * [Spotify Database for assignment]() 
     * [Assignements]()
 : Commented R file to perform complete GLM Analysis on different databases.
