@@ -11,7 +11,28 @@
 * [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/8126a9701fcd3c0c996511fa1f3a18bb2284db1d/ASM/)
 
 * Exercise on R: 
-    * [GLM Toolkit]()
+    * [GLM Toolkit - 1]()
     * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_data.csv) 
     * [Assignements](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Ex_LogitProbit.R)
-: Commented R file to perform complete GLM Analysis on different databases.
+: Commented R file to perform complete Logit, Probit, Ordinal Logit, and Multinomial Logit Analysis on different databases.
+
+### Class 5: 
+* [Slides on Poisson Regression]()
+
+* Exercise on R: 
+    * [GLM Toolkit - 2]()
+    * [Database for assignment]() 
+    * [Assignements]()
+: Commented R file to perform complete GLM Analysis (Poisson and overdispersed Poisson) on different databases.
+
+### Class 6: 
+* [Slides on Multilevel Analysis]()
+
+* Exercise on R: 
+    * [Multilevel Toolkit]()
+    * [Database for assignment]() 
+    * [Assignements]()
+: Commented R file to perform Multilevel Data Analysis.
+
+### Class 7: 
+* TBD
