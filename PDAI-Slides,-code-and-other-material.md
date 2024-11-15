@@ -17,7 +17,8 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb)
     * Created or modified in class
         * [Data types and operations](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_02DataTypesAndOperations.ipynb)
-    * Assignments: live examples [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Live.ipynb)
+    * [Assignments: live examples](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Live.ipynb) 
+ [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Live.ipynb)
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Assignments.ipynb)
 
 * [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/kahoot/PDAI_M1_2.xlsx)
