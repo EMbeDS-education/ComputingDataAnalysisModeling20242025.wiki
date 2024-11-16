@@ -25,8 +25,6 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 * Jupyter notebooks: 
     * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/main/PDAI/jupyter/jupyterNotebooks/03Collections.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/03Collections.ipynb)
-    * Created or modified in class
-        * [Collections and first taste of plots](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
     * [Assignments](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/assignments/03Collections_Assignments.ipynb) 
  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/03Collections_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/kahoot/PDAI_M1_3.xlsx)
@@ -71,8 +69,6 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/07Course_closing.ipynb)  
   * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/main/PDAI/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
-    * Created or modified in class
-        * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/main/PDAI/jupyter/jupyterNotebooks/in_class_07NumPy_Pandas.ipynb) 
 * [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/kahoot/PDAI_M1_7.xlsx)
     
 <!--  * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/07NumPy_Pandas_Assignments.ipynb)-->
