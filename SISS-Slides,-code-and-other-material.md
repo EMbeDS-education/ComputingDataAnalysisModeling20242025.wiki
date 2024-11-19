@@ -5,7 +5,7 @@
 * [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Linear%20Regression.pdf)
 
 * Exercise on R: 
-    * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/1_2_Linear_Regression.pdf)
+    * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
     * [Walmart Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/Walmart_Sales.csv) 
     * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/EX_1_2_Linear_regression.R)
 : Commented R file to perform complete Linear Regression Analysis on the Walmart database.
