@@ -12,6 +12,7 @@
 
 ### Class 3-4: 
 * Slides on Generalized Linear Models
+
 * Exercise on R: 
     * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_GLM_Toolkit_1.pdf)
     * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_data.csv) - [Spotify Database description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/Spotify_doc.pdf) 
