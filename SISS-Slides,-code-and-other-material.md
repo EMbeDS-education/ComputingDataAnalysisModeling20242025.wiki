@@ -13,7 +13,7 @@
 ### Class 3-4: 
 * Slides on Generalized Linear Models
 * Exercise on R: 
-    * GLM Toolkit - 1
+    * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_GLM_Toolkit_1.pdf)
     * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_data.csv) 
     * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Ex_LogitProbit.R)
 : Commented R file to perform complete Logit, Probit, Ordinal Logit, and Multinomial Logit Analysis on different databases.
