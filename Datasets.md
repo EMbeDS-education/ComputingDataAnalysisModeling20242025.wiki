@@ -15,6 +15,6 @@ This page collects the datasets used by one or more courses.
 
 - [Datasets Lohr (2022)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SISS/slides/Lohr_data.zip)
 
-- [CO2 Emission]() | [Documentation]()
+- [CO2 Emission](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/CO2_Emissions_new.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/CO2_em_doc.pdf)
 
-- [Wine quality dataset]() | [Documentation]()
+- [Wine quality dataset](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/wine_quality.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/wine_quality_doc.pdf)
