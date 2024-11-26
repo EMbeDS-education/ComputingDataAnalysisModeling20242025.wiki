@@ -39,3 +39,6 @@
 
 ### Class 7: 
 * TBD
+
+### Toolkit Database
+* At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Datasets), you will find all the databases covered in the different toolkits, along with the corresponding documentation. Additionally, the directory also contains other databases that you can use to practice your skills or to prepare your project for the final exam.
