@@ -14,3 +14,7 @@ This page collects the datasets used by one or more courses.
 - [Urban](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/datasets/urban.xlsx) ([_Description_](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/datasets/urban.docx))
 
 - [Datasets Lohr (2022)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SISS/slides/Lohr_data.zip)
+
+- [CO2 Emission]() | [Documentation]()
+
+- [Wine quality dataset]() | [Documentation]()
