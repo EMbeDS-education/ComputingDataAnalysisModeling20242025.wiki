@@ -63,14 +63,14 @@ __PDAI PM__
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-|1|Mon 05/02/24|  14:00-16:00|Introduction to Process-oriented Data Science |Via Maffi, Aula L'EMbeDS|
-|2|Fri 09/02/24|  14:00-16:00|TBD Libraries for Data Manipulation (Pandas 1) &<br> Application to financial and COVID data |Via Maffi, Aula L'EMbeDS|
-|3|Mon 12/02/24|  14:00-17:00|TBD Libraries for Data Manipulation (Pandas 2) &<br> EDA on Titanic & Assignments|Via Maffi, Aula L'EMbeDS|
-|4|Fri 16/02/24|  14:00-17:00|TBD Pre-processing & EDA & Project work|Via Maffi, Aula L'EMbeDS|
-|5|Mon 19/02/24|  14:00-17:00|TBD Unsupervised ML & Project work |Via Maffi, Aula L'EMbeDS|
-|6|Fri 23/02/24|  14:00-17:00|TBD Supervised ML & Project work    |Via Maffi, Aula L'EMbeDS|
-|7|Mon 26/02/24|  14:00-16:00|TBD Research-driven 1: KNIME Graphical Programming Language |Via Maffi, Aula L'EMbeDS|
-|8|Wed 28/02/24|  14:00-16:00|TBD  |Via Maffi, Aula L'EMbeDS|
+|1|Mon 05/02/25|  16:00-18:00|Introduction to Process-oriented Data Science |Sede centrale, Aula 3|
+|2|Fri 07/02/25|  14:00-16:00|TBD |Sede centrale, Aula 4|
+|3|Mon 10/02/25|  14:00-17:00|TBD |Via Maffi, Aula L'EMbeDS|
+|4|Fri 12/02/25|  14:00-17:00|TBD |Sede centrale, Aula 3|
+|5|Mon 17/02/25|  14:00-17:00|TBD  |Via Maffi, Aula L'EMbeDS|
+|6|Fri 19/02/25|  14:00-17:00|TBD     |Boyl, Aula 3|
+|7|Mon 24/02/25|  15:00-17:00|TBD  |Via Maffi, Aula L'EMbeDS|
+|8|Wed 28/02/25|  15:00-17:00|TBD  |Sede centrale, Aula 3|
  
 
 ## __SLLD__
