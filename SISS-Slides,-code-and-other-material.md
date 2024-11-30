@@ -11,7 +11,7 @@
 : Commented R file to perform complete Linear Regression Analysis on the Walmart database. | [Final Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_regression_walmart.R)
 
 ### Class 3-4: 
-* Slides on Generalized Linear Models
+* [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/3-GLM.pdf)
 
 * Exercise on R: 
     * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_GLM_Toolkit_1.pdf)
