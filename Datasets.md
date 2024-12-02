@@ -18,3 +18,5 @@ This page collects the datasets used by one or more courses.
 - [CO2 Emission](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/CO2_Emissions_new.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/CO2_em_doc.pdf)
 
 - [Wine quality dataset](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/wine_quality.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/wine_quality_doc.pdf)
+
+- [Heart disease dataset](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/heart.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/Heart_documentation.pdf)
