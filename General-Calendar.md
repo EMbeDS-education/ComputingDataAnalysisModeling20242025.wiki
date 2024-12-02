@@ -84,27 +84,27 @@ __SLLD 1__
 
 | Class| Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|
-| 1 | 05/02/24  | 16:00-18:00  | Intro, Clustering |    Chiaromonte         | Via Maffi, Aula L'EMbeDS |
-| 2 | 07/02/24  | 15:30-18:30  | Clustering | Chiaromonte           | Via Maffi, Aula L'EMbeDS |
-| 3 | 08/02/24  | 15:30-18:30  | Principal Components | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| 4 | 14/02/24  | 15:30-18:30  | Classification | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| 5 | 15/02/24  | 15:30-18:30  | Non-parametrics, Smoothing | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| 6 | 21/02/24  | 15:30-18:30  | Cross Validation | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| 7 | 22/02/24  | 15:30-18:30  | Resampling | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 1 | 05/02/25  | 14:00-16:00  | Intro, Clustering |    Chiaromonte         | Sede Centrale, Aula 3 |
+| 2 | 06/02/25  | 16:00-19:00  | Clustering | Chiaromonte           | Sede Centrale, Aula 3 |
+| 3 | 07/02/25  | 16:00-19:00  | Principal Components | Chiaromonte | Sede Centrale, Aula 4 |
+| 4 | 13/02/25  | 16:00-19:00  | Classification | Chiaromonte | Sede Centrale, Aula 3 |
+| 5 | 14/02/25  | 16:00-19:00  | Non-parametrics, Smoothing | Chiaromonte | Sede Centrale, Aula 2 |
+| 6 | 20/02/25  | 16:00-19:00  | Cross Validation | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 7 | 21/02/25  | 16:00-19:00  | Resampling | Chiaromonte | Via Maffi, Aula L'EMbeDS |
 
 
 __SLLD 2__
 
 | Class| Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|
-| 1 | 04/03/24  | 16:00-18:00  | Review Linear and Generalized Linear Models |    Chiaromonte         | Via Maffi, Aula L'EMbeDS |
-| 2 | 06/03/24  | 15:30-18:30  | Ridge and LASSO | Chiaromonte           | Via Maffi, Aula L'EMbeDS |
-| 3 | 07/03/24  | 15:30-18:30  | Feature Selection | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| 4 | 13/03/24  | 15:30-18:30  | Supervised Dimension Reduction | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| 5 | 14/03/24  | 15:30-18:30  | Feature Screening in Ultra-high Dimension | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| 6 | 20/03/24  | 15:30-18:30  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| 7 | 21/03/24  | 15:30-18:30  | Reducing, Selecting and Leveraging Structure  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
-| Exam | 09/05/24  | 15:30-18:30  | Project Presentations and Discussion  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 1 | 05/03/25  | 14:00-16:00  | Review Linear and Generalized Linear Models |    Chiaromonte         | Sede Centrale, Aula 3 |
+| 2 | 06/03/25  | 16:00-19:00  | Ridge and LASSO | Chiaromonte           | Via Maffi, Aula L'EMbeDS |
+| 3 | 07/03/25  | 16:00-19:00  | Feature Selection | Chiaromonte | Via Maffi, Aula L'EMbeDS |
+| 4 | 13/03/25  | 16:00-19:00  | Supervised Dimension Reduction | Chiaromonte | Sede Centrale, Aula 3 |
+| 5 | 14/03/25  | 16:00-19:00  | Feature Screening in Ultra-high Dimension | Chiaromonte | Sede Centrale, Aula 3 |
+| 6 | 20/03/25  | 16:00-19:00  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Sede Centrale, Aula 2 |
+| 7 | 21/03/25  | 16:00-19:00  | Reducing, Selecting and Leveraging Structure  | Chiaromonte | Sede Centrale, Aula 3 |
+| Exam | 09/05/25  | 15:00-19:00  | Project Presentations and Discussion  | Chiaromonte | Via Maffi, Aula L'EMbeDS |
 
 
 ## __DMPD__
