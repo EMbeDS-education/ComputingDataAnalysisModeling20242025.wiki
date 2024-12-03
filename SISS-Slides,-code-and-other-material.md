@@ -20,6 +20,12 @@
 : Commented R file to perform complete Logit, Probit, Ordinal Logit, and Multinomial Logit Analysis on different databases.
 
 ### Class 5: 
+* [Slides on Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/5_ordinalogit.pdf)
+
+* Exercise on R: 
+    * GLM Toolkit - 1: Reference and assignment on Ordinal Logit are the same of GLM Toolkit 1 (Class 3-4)
+
+### Class 6: 
 * Slides on Poisson Regression
 
 * Exercise on R: 
@@ -28,7 +34,7 @@
     * Assignment
 : Commented R file to perform complete GLM Analysis (Poisson and overdispersed Poisson) on different databases.
 
-### Class 6: 
+### Class 7: 
 * Slides on Multilevel Analysis
 
 * Exercise on R: 
@@ -37,8 +43,6 @@
     * Assignment
 : Commented R file to perform Multilevel Data Analysis.
 
-### Class 7: 
-* TBD
 
 ### Toolkit Database
 * At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Datasets), you will find all the databases covered in the different toolkits, along with the corresponding documentation. Additionally, the directory also contains other databases that you can use to practice your skills or to prepare your project for the final exam.
