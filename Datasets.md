@@ -20,3 +20,5 @@ This page collects the datasets used by one or more courses.
 - [Wine quality dataset](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/wine_quality.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/wine_quality_doc.pdf)
 
 - [Heart disease dataset](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/heart.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/datasets/Heart_documentation.pdf)
+
+- [Life Expectation - Multinomial logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/multinomial_logit_nation.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/multinomial_nation_doc.pdf)
