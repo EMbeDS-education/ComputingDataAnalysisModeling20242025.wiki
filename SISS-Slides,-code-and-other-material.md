@@ -26,7 +26,7 @@
     * GLM Toolkit - 1: Reference and assignment on Ordinal Logit are the same of GLM Toolkit 1 (Class 3-4)
 
 ### Class 6: 
-* Slides on Poisson Regression
+* [Slides on Poisson Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/6-poisson.pdf)
 
 * Exercise on R: 
     * GLM Toolkit - 2
@@ -35,7 +35,7 @@
 : Commented R file to perform complete GLM Analysis (Poisson and overdispersed Poisson) on different databases.
 
 ### Class 7: 
-* Slides on Multilevel Analysis
+* [Slides on Multilevel Analysis and Random Effects](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/7_multilevel%20models.pdf)
 
 * Exercise on R: 
     * Multilevel Toolkit
