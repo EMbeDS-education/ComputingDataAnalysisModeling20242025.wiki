@@ -11,10 +11,10 @@
 : Commented R file to perform complete Linear Regression Analysis on the Walmart database. | [Final Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_regression_walmart.R)
 
 ### Class 3-4: 
-* [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/3-GLM.pdf) | [R-Studio file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Ex_LogitProbit.R)
+* [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/3-GLM.pdf)
 
 * Exercise on R: 
-    * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_GLM_Toolkit_1.pdf)
+    * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_GLM_Toolkit_1.pdf) | [R-Studio file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Ex_LogitProbit.R)
     * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/balanced_spotify_data.csv) - [Spotify Database description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_doc.pdf): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_data.csv)
     * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Ex_LogitProbit.R)
 : Commented R file to perform complete Logit, Probit, Ordinal Logit, and Multinomial Logit Analysis on different databases.
