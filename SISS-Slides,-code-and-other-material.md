@@ -29,9 +29,9 @@
 * [Slides on Poisson Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/6-poisson.pdf)
 
 * Exercise on R: 
-    * GLM Toolkit - 2
+    * [GLM Toolkit - 2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/3_Generalized_Linear_Model_Poisson.pdf)
     * Database for assignment
-    * Assignment
+    * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/Assig_Poisson.R)
 : Commented R file to perform complete GLM Analysis (Poisson and overdispersed Poisson) on different databases.
 
 ### Class 7: 
