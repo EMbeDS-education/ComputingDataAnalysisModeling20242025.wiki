@@ -18,7 +18,7 @@ Slides and other support materials for this course will be made available throug
 **Topics of the lectures**: This is a tentative schedule of the topics, just to give an idea of the content of the course.
 
 - Lecture 1 (Introduction): 
-* > Modern IR, not just search engines! Boolean retrieval model. 
+* * Modern IR, not just search engines! Boolean retrieval model. 
 Matrix document-term. 
 Inverted list: dictionary + postings. How to implement AND, OR, and NOT queries, and their time complexities. 
 Phrase queries and positional index. 
