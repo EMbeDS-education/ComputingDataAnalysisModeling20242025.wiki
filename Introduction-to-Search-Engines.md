@@ -17,15 +17,21 @@ Slides and other support materials for this course will be made available throug
 
 **Topics of the lectures**: This is a tentative schedule of the topics, just to give an idea of the content of the course.
 
-- Lecture 1 (Introduction): 
-* * Modern IR, not just search engines! Boolean retrieval model. 
-Matrix document-term. 
-Inverted list: dictionary + postings. How to implement AND, OR, and NOT queries, and their time complexities. 
-Phrase queries and positional index. 
-Zone indexes.
-Posting list compression, codes: gamma, variable bytes (t-nibble), PForDelta, Elias-Fano.
+- Topic 1 (Introduction): 
+  - Modern IR, not just search engines! Web search engine's structure. 
+  - The Inverted List (IL): dictionary + postings. 
+  - The boolean retrieval model. How to implement AND, OR, and NOT queries, and their time complexities. 
+  - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.
 
+- Topic 2 (Storage): 
+  - Posting list compression and its codes: gamma, variable bytes (t-nibble), PForDelta, Elias-Fano.
+  - Document compression: a sketch on gzip for individual docs and group of docs.
+  - Document dedup (exact or approximate): Classic versus Locality-sensitive hashing (LSH)
+  - LSH: basics, hamming distance (proof of the probability bounds), shingling & Jaccard similarity (min-hashing), Cosine similarity.
+  - LSH use in an off-line and in an on-line setting. 
 
+- Topic 3 (Parsing): 
+  - 
 
 
 
