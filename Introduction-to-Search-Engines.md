@@ -13,11 +13,19 @@ Please use the right-sidebar to navigate the pages of interest.
 **Materials**: C.D. Manning, P. Raghavan, H. Schutze. [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/information-retrieval-book.html). Cambridge University Press, 2008. 
 Slides and other support materials for this course will be made available through this repository.
 
-**Attendance**: We expect lectures and Practicum sessions to be held **in presence**.
+**Attendance**: We expect lectures and hands-on sessions to be held **in presence**.
 
 **Topics of the lectures**: This is a tentative schedule of the topics, just to give an idea of the content of the course.
 
 - Lecture 1 (Introduction): 
+* > Modern IR, not just search engines! Boolean retrieval model. 
+Matrix document-term. 
+Inverted list: dictionary + postings. How to implement AND, OR, and NOT queries, and their time complexities. 
+Phrase queries and positional index. 
+Zone indexes.
+Posting list compression, codes: gamma, variable bytes (t-nibble), PForDelta, Elias-Fano.
+
+
 
 
 
