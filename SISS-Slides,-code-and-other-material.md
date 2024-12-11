@@ -38,11 +38,8 @@
 * [Slides on Multilevel Analysis and Random Effects](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/7_multilevel%20models.pdf)
 
 * Exercise on R: 
-    * Multilevel Toolkit
-    * Database for assignment
-    * Assignment
-: Commented R file to perform Multilevel Data Analysis.
-
+    * [Multilevel Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/4_Random_Effects.pdf) | [Multilevel Toolkit Script]()
+    * [Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/nlschools.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/MULTI_lang_doc.pdf)
 
 ### Toolkit Database
 * At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Datasets), you will find all the databases covered in the different toolkits, along with the corresponding documentation. Additionally, the directory also contains other databases that you can use to practice your skills or to prepare your project for the final exam.
