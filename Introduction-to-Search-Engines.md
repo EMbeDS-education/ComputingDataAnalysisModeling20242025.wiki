@@ -33,6 +33,47 @@ Slides and other support materials for this course will be made available throug
 - Topic 3 (Parsing): 
   - 
 
+The Web graph: some useful structural properties (such as Bow Tie). 
+
+Crawling: problems and algorithmic structure. The Bloom filter: definition, time/space complexity, and error bound.
+
+Compressed storage of documents: LZ-based compression. Storage and Transmission of single/group of file(s): Delta compression (Zdelta).
+Slide.
+
+Parsing: tokenization, normalization, lemmatization, stemming, thesauri. Statistical properties of texts: Zipf law: classical and generalized, Heaps law, Luhn's consideration.
+Sect. 2.1, 2.2 and 5.1.
+Slides on text parsing.
+
+Exact search: hashing. Prefix search: compacted trie, front coding, 2-level indexing.
+Sect. 5.2 of [MRS].
+Slides.
+
+Edit distance with e-errors via brute-force approach, or Dynamic Programming (possibly weighted). Overlap measure with k-gram index. An index for e-error matches based on k-gram index (with false positives, no false negatives). Phonetic match. Wild-card queries: Permuterm. Scoring of the candidates.
+
+
+Text-based ranking: dice, jaccard, tf-idf.
+Sect 6.2 of [MRS].
+Slides
+
+Vector space model and cosine similarity doc-doc and query-doc. Storage of tf-idf and use for computing document-query similarity. Fast top-k retrieval: many query terms, high idf, champion lists, fancy hits, clustering.
+Sect 6.3 and 7 of [MRS]
+
+Exact Top-K: WAND and blocked-WAND.
+
+
+Relevance feedback, Rocchio, pseudo-relevance feedback, query expansion. Performance measures: precision, recall, F1, DCG and NDCG. Exercise on (Blocked) WAND.
+Sect 8.1-8.3 and 9 [MRS].
+
+Random Walks. Link-based ranking: PageRank.
+Sect 21.1 and 21.2 of [MRS].
+Slides.
+
+Topic-specific PageRank. Personalized PageRank. HITS. Application to Text Summarization. Exercise on PageRank.
+Sect 21.2.3 and 21.3 of [MRS].
+
+Projections to smaller spaces: Latent Semantic Indexing (LSI). Exercise on TF-IDF.
+Chapter 18 of [MRS].
+Slides.
 
 
 
