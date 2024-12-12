@@ -6,7 +6,7 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Duration**: 20h, January-May 2025.
 
-**Room**: TBD
+**Room**: TBD (Lectures are held in presence)
 
 **Description**:  The goal of this course is to introduce with a light technical, yet rigorous, educational approach the main methodologies, algorithms, and AI techniques that underlie the design of modern search engines and, in general, Information Retrieval systems. The lectures will be structured so that we will describe, study, and analyze the main components of a search engine: Crawler, Parser, Indexer, Query resolver, Query and Document annotator, and Results Ranker. We will also deal with the novel Generative AI tools and how they contribute to shaping a new search task. The structure of the lectures will also allow us to talk about text mining and text analytics in general, thus stimulating multi-disciplinary discussions that pertain to other applications, not limited to (web) search.
 
@@ -14,8 +14,6 @@ Please use the right-sidebar to navigate the pages of interest.
 - C.D. Manning, P. Raghavan, H. Schutze. [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/information-retrieval-book.html). Cambridge University Press, 2008. 
 - P. Ferragina. [Pearls of Algorithm Engineering](https://www.cambridge.org/core/books/pearls-of-algorithm-engineering/95061352D7263CCCBD4F243018236EB2). Cambridge University Press, 2023.
 - Slides and other support materials for this course will be made available through this repository.
-
-**Attendance**: We expect lectures and hands-on sessions to be held **in presence**.
 
 **Topics of the lectures**: This is a tentative schedule of the topics, just to give an idea of the course content.
 
@@ -53,9 +51,9 @@ Please use the right-sidebar to navigate the pages of interest.
   - Topic-specific PageRank. Personalized PageRank. Trust-based PageRank. HITS. 
   - Applications to Text Summarization. Exercise on PageRank.
 
-- Topics 7 (Retrieval Augmented Generation):
-  - Generative AI in search, and its limitations
-  - RAG: definition, features, components.
+- Topics 7 (Advanced topics):
+  - Entity linking and Knowledge graphs ([Tagme and other tools](https://sobigdata.d4science.org/web/tagme/service-overview))
+  - Generative AI and [Retrieval Augmented Generation (RAG)](https://www.linkedin.com/posts/weaviate-io_struggling-to-keep-up-with-new-rag-variants-activity-7272294342122192896-iMs1/): definition, features, components.
   - Hands-on on [Elastic Search](https://www.elastic.co/) versus [Weaviate](https://weaviate.io/)
 
 
