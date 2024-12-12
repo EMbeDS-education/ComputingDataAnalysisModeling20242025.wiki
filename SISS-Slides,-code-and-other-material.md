@@ -42,8 +42,8 @@
     * [Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/nlschools.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/MULTI_lang_doc.pdf)
 
 ### Final Exam 
-* We suggest using the database at the link below for your final project. It is an ISTAT database concerning the lifestyle and health habits of a sample of Italian households. The database covers the period from 2015 to 2021.
-** [Database CSV (ZIP)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/ISTAT_db.csv.zip) | [Documentation (ZIP directory)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/DOC_ISTAT.zip) | [Labels](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/etichette_data.xlsx)
+We suggest using the database at the link below for your final project. It is an ISTAT database concerning the lifestyle and health habits of a sample of Italian households. The database covers the period from 2015 to 2021.
+* [Database CSV (ZIP)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/ISTAT_db.csv.zip) | [Documentation (ZIP directory)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/DOC_ISTAT.zip) | [Labels](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/etichette_data.xlsx)
 
 ### Toolkit Database
 * At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Datasets), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam.
