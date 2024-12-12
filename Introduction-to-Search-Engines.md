@@ -10,70 +10,53 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Description**:  The goal of this course is to introduce with a light technical, yet rigorous, educational approach the main methodologies, algorithms, and AI techniques that underlie the design of modern search engines and, in general, Information Retrieval systems. The lectures will be structured so that we will describe, study, and analyze the main components of a search engine: Crawler, Parser, Indexer, Query resolver, Query and Document annotator, and Results Ranker. We will also deal with the novel Generative AI tools and how they contribute to shaping a new search task. The structure of the lectures will also allow us to talk about text mining and text analytics in general, thus stimulating multi-disciplinary discussions that pertain to other applications, not limited to (web) search.
 
-**Materials**: C.D. Manning, P. Raghavan, H. Schutze. [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/information-retrieval-book.html). Cambridge University Press, 2008. 
-Slides and other support materials for this course will be made available through this repository.
+**Materials**: 
+- C.D. Manning, P. Raghavan, H. Schutze. [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/information-retrieval-book.html). Cambridge University Press, 2008. 
+- P. Ferragina. [Pearls of Algorithm Engineering](https://www.cambridge.org/core/books/pearls-of-algorithm-engineering/95061352D7263CCCBD4F243018236EB2). Cambridge University Press, 2023.
+- Slides and other support materials for this course will be made available through this repository.
 
 **Attendance**: We expect lectures and hands-on sessions to be held **in presence**.
 
-**Topics of the lectures**: This is a tentative schedule of the topics, just to give an idea of the content of the course.
+**Topics of the lectures**: This is a tentative schedule of the topics, just to give an idea of the course content.
 
-- Topic 1 (Introduction): 
+- Topic 1 (Introduction) [MRS: Chap 1, and Sect. 2.3-2.4]: 
   - Modern IR, not just search engines! Web search engine's structure. 
   - The Inverted List (IL): dictionary + postings. 
-  - The boolean retrieval model. How to implement AND, OR, and NOT queries, and their time complexities. 
+  - The boolean retrieval model. How to implement AND, OR, NOT queries, skip pointers, and time complexities. 
   - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.
 
-- Topic 2 (Storage): 
+- Topic 2 (Storage) [F: Chap 11, Sect 5.3, 19.6]: 
   - Posting list compression and its codes: gamma, variable bytes (t-nibble), PForDelta, Elias-Fano.
   - Document compression: a sketch on gzip for individual docs and group of docs.
-  - Document dedup (exact or approximate): Classic versus Locality-sensitive hashing (LSH)
+  - Document deduplication (exact or approximate): Classic versus Locality-sensitive hashing (LSH).
   - LSH: basics, hamming distance (proof of the probability bounds), shingling & Jaccard similarity (min-hashing), Cosine similarity.
-  - LSH use in an off-line and in an on-line setting. 
+  - LSH: use in offline and online settings. 
 
-- Topic 3 (Parsing): 
-  - 
+- Topic 3 (Parsing) [MRS: Sect 2.1, 2.2, 5.1, 19.2] 
+  - Sketch of crawling: properties of the Web graph (a note on the Bloom Filter).
+  - Sketch of document parsing: tokenization, normalization, lemmatization, stemming, thesauri. 
+  - The Zipf, Heaps, and Luhn laws.
 
-The Web graph: some useful structural properties (such as Bow Tie). 
+- Topic 4 (Indexing) [MRS: Chap 3 and Sect 5.2] 
+  - Exact search over the dictionary: hashing. Prefix search: compacted trie, front coding, 2-level indexing.
+  - Approximate search over the dictionary: via Dynamic Programming (possibly weighted), via overlap measure with k-gram index. 
+  - Wild-card queries: Permuterm. 
 
-Crawling: problems and algorithmic structure. The Bloom filter: definition, time/space complexity, and error bound.
+- Topic 5 (Content-based Ranking) [sect 6.2, 6.3, 7.1, 8.1, 9.1]
+  - Text-based ranking: dice, jaccard, tf-idf.
+  - Vector space model and cosine similarity doc-doc and query-doc. Sketch of fast top-k retrieval (high idf, clustering).
+  - Relevance feedback: Rocchio, query expansion. 
+  - Performance measures: precision, recall, F1, DCG and NDCG. 
 
-Compressed storage of documents: LZ-based compression. Storage and Transmission of single/group of file(s): Delta compression (Zdelta).
-Slide.
+- Topic 6 (Network-based ranking) [Chap 21].
+  - Random Walks. Link-based ranking: PageRank.
+  - Topic-specific PageRank. Personalized PageRank. Trust-based PageRank. HITS. 
+  - Applications to Text Summarization. Exercise on PageRank.
 
-Parsing: tokenization, normalization, lemmatization, stemming, thesauri. Statistical properties of texts: Zipf law: classical and generalized, Heaps law, Luhn's consideration.
-Sect. 2.1, 2.2 and 5.1.
-Slides on text parsing.
-
-Exact search: hashing. Prefix search: compacted trie, front coding, 2-level indexing.
-Sect. 5.2 of [MRS].
-Slides.
-
-Edit distance with e-errors via brute-force approach, or Dynamic Programming (possibly weighted). Overlap measure with k-gram index. An index for e-error matches based on k-gram index (with false positives, no false negatives). Phonetic match. Wild-card queries: Permuterm. Scoring of the candidates.
-
-
-Text-based ranking: dice, jaccard, tf-idf.
-Sect 6.2 of [MRS].
-Slides
-
-Vector space model and cosine similarity doc-doc and query-doc. Storage of tf-idf and use for computing document-query similarity. Fast top-k retrieval: many query terms, high idf, champion lists, fancy hits, clustering.
-Sect 6.3 and 7 of [MRS]
-
-Exact Top-K: WAND and blocked-WAND.
-
-
-Relevance feedback, Rocchio, pseudo-relevance feedback, query expansion. Performance measures: precision, recall, F1, DCG and NDCG. Exercise on (Blocked) WAND.
-Sect 8.1-8.3 and 9 [MRS].
-
-Random Walks. Link-based ranking: PageRank.
-Sect 21.1 and 21.2 of [MRS].
-Slides.
-
-Topic-specific PageRank. Personalized PageRank. HITS. Application to Text Summarization. Exercise on PageRank.
-Sect 21.2.3 and 21.3 of [MRS].
-
-Projections to smaller spaces: Latent Semantic Indexing (LSI). Exercise on TF-IDF.
-Chapter 18 of [MRS].
-Slides.
+- Topics 7 (Retrieval Augmented Generation):
+  - Generative AI in search, and its limitations
+  - RAG: definition and features
+  - hands-on on [Elastic Search](https://www.elastic.co/) versus [Weaviate](https://weaviate.io/)
 
 
 
