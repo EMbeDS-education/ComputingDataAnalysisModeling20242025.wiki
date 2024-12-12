@@ -55,8 +55,8 @@ Please use the right-sidebar to navigate the pages of interest.
 
 - Topics 7 (Retrieval Augmented Generation):
   - Generative AI in search, and its limitations
-  - RAG: definition and features
-  - hands-on on [Elastic Search](https://www.elastic.co/) versus [Weaviate](https://weaviate.io/)
+  - RAG: definition, features, components.
+  - Hands-on on [Elastic Search](https://www.elastic.co/) versus [Weaviate](https://weaviate.io/)
 
 
 
