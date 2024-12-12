@@ -59,7 +59,7 @@ __PDAI 1__
 
 __PDAI PM__
 
-> The calendar of PDAI PM IS A TEMPLATE. IT WILL BE POPULATED LATER ON
+> The calendar of PDAI PM may be subject to change
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
