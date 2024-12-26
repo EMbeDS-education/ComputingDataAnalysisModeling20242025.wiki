@@ -43,14 +43,12 @@ Please use the right-sidebar to navigate the pages of interest.
 - Topic 5 (Content-based Ranking) [sect 6.2, 6.3, 7.1, 8.1, 9.1]
   - Text-based ranking: dice, jaccard, tf-idf.
   - Vector space model and cosine similarity doc-doc and query-doc. Sketch of fast top-k retrieval (high idf, clustering).
-  - Relevance feedback: Rocchio, query expansion. 
   - Performance measures: precision, recall, F1, DCG and NDCG. 
 
 - Topic 6 (Network-based ranking) [Chap 21].
   - Random Walks. Link-based ranking: PageRank.
-  - Topic-specific PageRank. Personalized PageRank. Trust-based PageRank. HITS. 
-  - Applications to Text Summarization. Exercise on PageRank.
-
+  - Topic-specific PageRank. Personalized PageRank.  
+  
 - Topics 7 (Advanced topics):
   - Entity linking and Knowledge graphs ([Tagme and other tools](https://sobigdata.d4science.org/web/tagme/service-overview))
   - Generative AI and [Retrieval Augmented Generation (RAG)](https://www.linkedin.com/posts/weaviate-io_struggling-to-keep-up-with-new-rag-variants-activity-7272294342122192896-iMs1/): definition, features, components.
