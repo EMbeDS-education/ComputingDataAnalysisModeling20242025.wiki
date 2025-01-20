@@ -1,6 +1,6 @@
 ## Module 1
 
-_Note_: Materials for each Practicum will be updated and uploaded right before the corresponding lecture.
+_Note_: Materials for each Practicum may be updated and re-uploaded prior to the corresponding lecture (make sure you are accessing the most up to date materials).
 
 ### Lecture 1 and 2: 
 * [Clustering Outline](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/main/SLLD/slides/1_Clustering_Outline.pdf)
@@ -58,21 +58,11 @@ _Note_: Materials for each Practicum will be updated and uploaded right before t
 ---
 ## Projects
 ### Oral Presentations Session
-### Thur May 09, 2024, 3:30pm onward, L'EMbeDS Lab (Aula 3, Via Maffi) 
+### Fri May 09, 2025, 3:00pm onward, L'EMbeDS Lab (Aula 3, Via Maffi) 
 
-1. Group: Suqi Chen, Giovanni Stivella (SSSA Allievi). SLLD 1 and SLLD 2. [A study of US election results based on demographic characteristics](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Chen_Stivella.pdf).
-2. Group: Alessandro Valfré (SSSA Allievo), Chiara Marino (UniPi). SLLD 1 and SLLD 2. [Populism On The Rise: Micro Analysis of Italian Election Results (2018 - 2019)](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Marino_Valfre.pdf)
-3. Group: Antonio Ciociola, Antonio Salvalaggio, Emanuele Rossi (SSSA Allievi). SLLD 1 and SLLD 2. [Analysis on the popularity of songs on Spotify](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Ciociola_Rossi_Salvalaggio.pdf).
-4. Group: Giulio Lanza, Giaime Paolo Pes  (SSSA Allievi). SLLD 1. [Classifiers for SPAM detection](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Lanza_Pes.pdf).
-5. Group: Maurilio Menduni De Rossi, Lucia D’Amore(SSSA Allievi). SLLD 1. [A longitudinal study of behavioral consequences of Early Life Stress in rats](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/DAmore_DeRossi.pdf).
-6. Group: Davide Bacigalupi, Pietro Pianini (SSSA Allievi). SLLD 2. [Bankruptcy prediction using Taiwanese data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Bacigalupi_Pianini_modified.pdf).
-
-7. Group: Davide Testa (PhD Student AI). SLLD 1 and SLLD 2. [Unveiling Word Meaning: A statistical study on primitive semantic features](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Testa.pdf).
-8. Group: Tobias Recha, Geon Kang (PhD Students Agro-Bio Diversity). SLLD 1 and SLLD 2. [Analysis of sorghum varieties  based on phenotype and genotype](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Kang_Recha.pdf).
-9. Group: Saverio Barabuffi (Post-doctoral Student). SLLD 1 and SLLD 2. [Study on quality of patents](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Barabuffi.pdf).
-
-10. Group: Claudio Mazzi (PhD Student AI for Society). SLLD 1 and SLLD 2. [Classification algorithms in healthcare data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/Mazzi.pdf). Presented on May 29, 2024.
-
+1. Group: Name, Name... (type of students). Modules. [Project title](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/file.pdf).
+2. ...
+3. ...
 
 **Instructions for Oral Presentations**
 
@@ -89,21 +79,11 @@ _Some parameters_:
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
 ### Written Reports 
-### Due date: Mon May 20, 2024 
+### Due date: Mon May 19, 2025 
 
-1. Group: Suqi Chen, Giovanni Stivella (SSSA Allievi). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_Chen_Stivella.pdf).
-2. Group: Alessandro Valfré (SSSA Allievo), Chiara Marino (UniPi). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_Valfrè_Marino.pdf).
-3. Group: Antonio Ciociola, Antonio Salvalaggio, Emanuele Rossi (SSSA Allievi). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_Ciociola_Rossi_Salvalaggio.pdf).
-4. Group: Giulio Lanza, Giaime Paolo Pes  (SSSA Allievi). SLLD 1. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_Lanza_Pes.pdf).
-5. Group: Maurilio Menduni De Rossi, Lucia D’Amore(SSSA Allievi). SLLD 1. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_MenduiniDeRossi_DAmore.pdf).
-6. Group: Davide Bacigalupi, Pietro Pianini (SSSA Allievi). SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_Bacigalupi_Pianini.pdf).
-
-7. Group: Davide Testa (PhD Student AI). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_Testa.pdf).
-8. Group: Tobias Recha, Geon Kang (PhD Students Agro-Bio Diversity). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_Recha_Kang.pdf).
-9. Group: Saverio Barabuffi (Post-doctoral Student). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/file_name.pdf).
-
-10. Group: Claudio Mazzi (PhD Student AI for Society). SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_Mazzi.pdf). Submitted on May 29, 2024.
-
+1. Group: Name, Name... (type of students). Modules. [Report title](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/file.pdf).
+2. ...
+3. ...
 
 **Instructions for Written Reports**
 
