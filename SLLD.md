@@ -12,11 +12,11 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Practicum coordinator**: Simone Tonini (simone.tonini@santannapisa.it)
 
-**Course referent**: Giovanni Stivella (giovanni.stivella@santannapisa.it)
+**Course referent**: Giaime Paolo Pes (giaimepaolo.pes@santannapisa.it)
  
 **Language**: English
 
-**Duration**: Module 1 20h (February 5 to 22, 2024); Module 2 20h (March 4 to 21, 2024).
+**Duration**: Module 1 20h (February 5 to 21, 2025); Module 2 20h (March 5 to 21, 2025).
 
 **Description**: This course will introduce the students to various aspects of contemporary Statistical Learning, with a particular focus on approaches for the analysis of large, complex datasets. The content will be organized in two Modules, and will include topics selected from the following areas: 
 
@@ -34,13 +34,11 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 * Subsampling/partitioning approaches for ultra-high sample sizes
 * Under- and oversampling approaches for data rebalancing
 
-
 Compared to traditional courses on multivariate statistics, regression and linear/generalized linear models, the focus will be on analyzing actual datasets of interest to the students through projects and Practicum sessions associated to each lecture. 
 
 **Materials**: Our main reference texts will be 
 - _An Introduction to Statistical Learning – with Applications in R_ (James, Witten, Hastie, Tibshirani; Springer 1st ed. 2013, 2nd ed. 2021). Copies of the book are available at the SSSA library, but you can download pdf versions of both the 1st and the 2nd editions, which comprises additional topics and materials, from the site https://www.statlearning.com/ (scroll to the bottom). At the site you can also find a python-based version of the book. There are also numerous publicly available MOOC materials associated with the textbook, some from the authors themselves, see for instance: 
-  * http://www-bcf.usc.edu/~gareth/ISL/
-  * http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/   
+  * http://www-bcf.usc.edu/~gareth/ISL/   
   * https://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/ 
 - _Computer Age Statistical Inference_ (Efron, Hastie; Cambridge University Press 2016). 
 
@@ -52,7 +50,7 @@ Slides and other support materials for the course will be made available through
 **Evaluation**: Evaluation will be based on project presentations and written reports to be held/handed in at the end of the course. Each project will revolve around a dataset, to which students will apply techniques and approaches described during the course – thus building an overall analysis to be summarized in the final presentation and report. Ideally, students will work on datasets of their own choice. These could be related to their own research, or selected from public sources, see for instance:
 * [Compilation of data sources by R.H. Lock](http://myslu.stlawu.edu/~rlock/data2016.html) 
 * [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/)
-* [UCR Time Series Classification Archive](http://www.cs.ucr.edu/~eamonn/time_series_data/)
+* [UCR Time Series Classification Archive](https://www.cs.ucr.edu/~eamonn/time_series_data_2018/)
 * [AWS public data sets (Amazon)](https://aws.amazon.com/public-datasets/) 
 * [Italian Covid-19 data (Protezione Civile)](https://opendatadpc.maps.arcgis.com/apps/opsdashboard/index.html#/b0c68bce2cce478eaac82fe38d4138b1)
 
@@ -60,6 +58,6 @@ _Note 1: projects can be individual, or group-based, depending on interests and 
 
 _Note 2: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports during a joint session to be scheduled after the end of both modules (likely in May)._ 
 
-**Attendance**: The course will be offered in person (see rooms specified in the general calendar), possibly with an option for remote attendance through WebEx or Teams for students who may not be able to participate in person. Details on remote attendance will also be determined and announced at the beginning of the course. Allievi Ordinari of Scuola Superiore Sant'Anna are required to attend in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project).  
+**Attendance**: The course will be offered in person (see rooms specified in the general calendar), possibly with an option for remote attendance through WebEx or Teams for students who may not be able to participate in person. Details on remote attendance will also be determined and announced at the beginning of the course. Allievi Ordinari of Scuola Superiore Sant'Anna are required to attend in person, if not explicitly justified (e.g., Allievi participating to the ERASMUS project abroad).  
 
 **Prerequisites**: A working knowledge of basic statistical inference procedures (point estimation, confidence intervals, testing) and linear and generalized linear models. Such a working knowledge can be obtained, or refreshed, through the SISS course offered by Chiara Seghieri. 
