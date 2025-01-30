@@ -70,13 +70,33 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
   * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/main/PDAI/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/kahoot/PDAI_M1_7.xlsx)
+
+
+
     
 <!--  * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/07NumPy_Pandas_Assignments.ipynb)-->
+
 ---
 ### Further material
 Images, CSV files and other files necessary in some of the notebooks
 * [images](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/tree/main/PDAI/jupyter/jupyterNotebooks/images)
 * [csv files](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/tree/main/PDAI/jupyter/jupyterNotebooks/csv)
+
+
+
+
+# Module 2 PDAI-PM
+
+
+* Introduction to Process-oriented Data Science and Process mining
+  - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_01IntroToProcessMining.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_01IntroToProcessMining.ipynb)
+  - [Slides on Disco tutorial](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/slides/processMining/ProcessMiningTutorial.pdf) ([pptx](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/slides/processMining/ProcessMiningTutorial.pptx))
+    - [Compact version with only tool-related instructions](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/slides/processMining/ProcessMiningTutorialShortx6.pdf)
+  - Necessary CSV files
+    - [Burgers](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/slides/processMining/burgers.csv)
+    - [Purchases](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/slides/processMining/PurchasingExample.csv)
+
 
 
 
