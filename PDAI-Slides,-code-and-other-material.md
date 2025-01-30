@@ -1,6 +1,7 @@
 To download a jupyter notebook, right-click on the link, and select 'Save link as'
 - Jupyter notebooks will be used as 'slides'
 
+
 # Module 1
 ### Class 1: 
 * [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/slides/01introduction.pdf)
