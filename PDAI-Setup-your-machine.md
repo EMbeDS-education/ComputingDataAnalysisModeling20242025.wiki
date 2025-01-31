@@ -86,4 +86,14 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 
 
 
+---
+
+# PDAI2-PM
+
+## Install [Disco](https://fluxicon.com/disco/)
+- If you have a @santannapisa.it email, you can get an Academic Alliance for free
+- If not, the demo version is enough for the sake of this course.
+
+# Install [PM4Py](https://processintelligence.solutions/pm4py)
+- It is a python library. In our notebooks you will find the instructions to install it
 
