@@ -69,8 +69,8 @@ __PDAI PM__
 |4|Fri 12/02/25|  14:00-17:00|The Python library for Process Mining: PM4Py <br/>Data lab |Sede centrale, Aula 3|
 |5|Mon 17/02/25|  14:00-17:00|Petri nets and the Alpha Miner   <br/>Data lab|Via Maffi, L'EMbeDS Lab (Aula 3)|
 |6|Fri 19/02/25|  14:00-17:00|Dependency Graphs and Heuristic miner <br/>Data lab    |Boyl, Aula 3|
-|7|Mon 24/02/25|  15:00-17:00|TBD  |Via Maffi, L'EMbeDS Lab (Aula 3)|
-|8|Wed 28/02/25|  15:00-17:00|TBD  |Sede centrale, Aula 3|
+|7|Mon 24/02/25|  15:00-17:00|Conformance checking  |Via Maffi, L'EMbeDS Lab (Aula 3)|
+|8|Wed 28/02/25|  15:00-17:00|Project work  |Sede centrale, Aula 3|
  
 
 ## __SLLD__
