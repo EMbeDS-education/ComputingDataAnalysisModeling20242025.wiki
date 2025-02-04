@@ -60,4 +60,4 @@ _Note 2: Students attending only Module 1 or only Module 2 will still present th
 
 **Attendance**: The course will be offered in person (see rooms specified in the general calendar), possibly with an option for remote attendance through WebEx or Teams for students who may not be able to participate in person. Details on remote attendance will also be determined and announced at the beginning of the course. Allievi Ordinari of Scuola Superiore Sant'Anna are required to attend in person, if not explicitly justified (e.g., Allievi participating to the ERASMUS project abroad).  
 
-**Prerequisites**: A working knowledge of basic statistical inference procedures (point estimation, confidence intervals, testing) and linear and generalized linear models. Such a working knowledge can be obtained, or refreshed, through the SISS course offered by Chiara Seghieri. 
+**Prerequisites**: A working knowledge of basic statistical inference procedures (point estimation, confidence intervals, testing) and linear and generalized linear models. Such a working knowledge can be obtained, or refreshed, through the ASM course offered by Chiara Seghieri. 
