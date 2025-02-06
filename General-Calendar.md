@@ -70,7 +70,7 @@ __PDAI PM__
 |5|Mon 17/02/25|  14:00-17:00|Petri nets and the Alpha Miner   <br/>Data lab|Via Maffi, L'EMbeDS Lab (Aula 3)|
 |6|Wed 19/02/25|  14:00-17:00|Dependency Graphs and Heuristic miner <br/>Data lab    |Boyl, Aula 3|
 |7|Mon 24/02/25|  15:00-17:00|Conformance checking  |Via Maffi, L'EMbeDS Lab (Aula 3)|
-|8|Tue 25/02/25|  15:00-17:00|Project work  |Sede centrale, Aula 3|
+|8|Wed 26/02/25|  15:00-17:00|Project work  |Boyl, Aula 3|
  
 
 ## __SLLD__
