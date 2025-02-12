@@ -17,6 +17,8 @@
 * [Extra coding exercises](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/PDAI-Extra-coding-exercises)
 ### [ASM](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/ASM)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/SISS-Slides,-code-and-other-material)
+### [ASM2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/ASM2)
+* [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/ASM2-Slides,-code-and-other-material)
 ### [SLLD](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/SLLD)
 * [Slides, code and other material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/SLLD-Slides,-code-and-other-material)
 
