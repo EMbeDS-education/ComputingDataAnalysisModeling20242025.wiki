@@ -28,16 +28,7 @@ We expect lectures and practicum sessions to be held in presence.
 **Evaluation**
 Evaluation will be based on oral examination from group project work.
 
-**Calendar and Syllabus**:
-| Date   | Time   | Topic (may change according to pace of classes)                              | Location           |
-|--------|--------|------------------------------------------------------------------------------|--------------------|
-| 14/11  | 15-17  | Introduction to the course and to linear regression                          | Centrale, Aula 2   |
-| 19/11  | 14-17  | Linear regression: model diagnostics, multiple linear regression             | Alliata, Aula 1    |
-| 25/11  | 17-20  | GLM introduction, logit model                                                | Maffi, Aula 2      |
-| 29/11  | 14-17  | Probit model, ordinal logit and probit                                       | Centrale, Aula 2   |
-| 3/12   | 17-20  | Poisson regression and other GLMs                                            | Alliata, Aula 1    |
-| 9/12   | 14-17  | Random effect models                                                         | Alliata, Aula 1    |
-| 11/12  | 14-17  | Recap and applications                                                       | Centrale, Aula 4   |
+
 
 **Prerequisites**: A working knowledge of probability and descriptive statistics.
 
