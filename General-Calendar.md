@@ -41,9 +41,7 @@ __ASM Calendar:__
 
 [INFORMATION NON UPDATED FOR ASM2]
 ASM2: Applied Statistical Modeling 2. Valentina Lorenzoni, 20h
-- Second semester: 14.11.2024 - 11.12.2024, 20h (lectures and practicum), 4 weeks.
-
-The course aims at providing students with methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software.
+- Second semester: xx.02.2025 - xx.03.2025, 20h (lectures and practicum), 4 weeks.
 
 __ASM2 Calendar:__
 
