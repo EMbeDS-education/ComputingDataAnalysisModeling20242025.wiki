@@ -1,3 +1,5 @@
+>TO BE UPDATED!
+
 This is the home page of the course **ASM2: Applied Statistical Modeling 2**.
 
 Please use the right-sidebar to navigate the pages of interest.
