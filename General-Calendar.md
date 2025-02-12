@@ -37,6 +37,27 @@ __ASM Calendar:__
 | 9/12   | 14-17  | Random effect models                                                         | Alliata, Aula 1    |
 | 11/12  | 14-17  | Recap and applications                                                       | Centrale, Aula 4   |
 
+## __ASM2__
+
+[INFORMATION NON UPDATED FOR ASM2]
+ASM2: Applied Statistical Modeling 2. Valentina Lorenzoni, 20h
+- Second semester: 14.11.2024 - 11.12.2024, 20h (lectures and practicum), 4 weeks.
+
+The course aims at providing students with methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software.
+
+__ASM2 Calendar:__
+
+| Date   | Time   | Topic (may change according to pace of classes)                              | Location           |
+|--------|--------|------------------------------------------------------------------------------|--------------------|
+| 14/11  | 15-17  | Introduction to the course and to linear regression                          | Centrale, Aula 2   |
+| 19/11  | 14-17  | Linear regression: model diagnostics, multiple linear regression              | Alliata, Aula 1    |
+| 25/11  | 17-20  | GLM introduction, logit model                                                | Maffi, Aula 2      |
+| 29/11  | 14-17  | Probit model, ordinal logit and probit                                       | Centrale, Aula 2   |
+| 3/12   | 17-20  | Poisson regression and other GLMs                                            | Alliata, Aula 1    |
+| 9/12   | 14-17  | Random effect models                                                         | Alliata, Aula 1    |
+| 11/12  | 14-17  | Recap and applications                                                       | Centrale, Aula 4   |
+
+
 ## __PDAI__
 
 PDAI: Programming & Data Analytics & AI. Andrea Vandin, 40h
