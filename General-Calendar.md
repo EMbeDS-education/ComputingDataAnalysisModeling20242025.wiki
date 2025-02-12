@@ -23,7 +23,6 @@ The general calendar of the courses __is provided below__ (or will be made avail
 ASM: Applied Statistical Modeling. Chiara Seghieri and Claudio Mazzi, 20h
 - First semester: 14.11.2024 - 11.12.2024, 20h (lectures and practicum), 4 weeks.
 
-The course aims at providing students with methodological and applied background on statistical models for analysing data with different types of response variables. The course has a practice-oriented approach with applications in the context of social sciences and practical examples using R software.
 
 __ASM Calendar:__
 
