@@ -102,7 +102,7 @@ Images, CSV files and other files necessary in some of the notebooks
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_02NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_02NumPy_Pandas.ipynb)
 
-###  Class 4: The Python library for Process Mining: PM4Py
+###  Classes 4-5: The Python library for Process Mining: PM4Py
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_03pm4py.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_03pm4py.ipynb)
 
