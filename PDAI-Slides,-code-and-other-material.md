@@ -107,8 +107,8 @@ Images, CSV files and other files necessary in some of the notebooks
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_03pm4py.ipynb)
 
 ###  Classes 6: The Alpha miner
-  - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_04PetriNets_AlphaMiner.ipynb.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_04PetriNets_AlphaMiner.ipynb.ipynb)
+  - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_04PetriNets_AlphaMiner.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_04PetriNets_AlphaMiner.ipynb)
 
 
 
