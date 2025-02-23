@@ -102,9 +102,12 @@ Images, CSV files and other files necessary in some of the notebooks
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_02NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_02NumPy_Pandas.ipynb)
 
-###  Classes 4-5: The Python library for Process Mining: PM4Py
-  - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_03pm4py.ipynb) 
+###  Classes 4-5: The Python library for Process Mining: PM4Py. PM and Data: case studies, benchmarks, etc
+  - [Notebook PM4Py](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_03pm4py.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_03pm4py.ipynb)
+  - [Notebook PM and Data: case studies, benchmarks, event data vs non event data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_03PM_and_Data.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_03PM_and_Data.ipynb)
+
 
 ###  Class 6: Petri nets and the Alpha miner
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_04PetriNets_AlphaMiner.ipynb) 
