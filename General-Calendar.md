@@ -84,7 +84,7 @@ __PDAI PM__
 |1|Wed 05/02/25|  16:00-18:00|Introduction to Process-oriented Data Science with Disco |Sede centrale, Aula 3|
 |2|Fri 07/02/25|  14:00-16:00|Advanced libraries for data manipulation and visualization (Numpy) |Via Maffi, L'EMbeDS Lab (Aula 3)|
 |3|Mon 10/02/25|  14:00-17:00|Advanced libraries for data manipulation and visualization (Pandas) |Via Maffi, L'EMbeDS Lab (Aula 3)|
-|4|Wed 12/02/25|  14:00-17:00|The Python library for Process Mining: PM4Py <br/>PM and Data: Case studies, benchmarks, event data vs non event data |Sede centrale, Aula 3|
+|4|Wed 12/02/25|  14:00-17:00|The Python library for Process Mining: PM4Py <br/>PM and Data: Case studies, benchmarks... |Sede centrale, Aula 3|
 |5|Mon 17/02/25|  14:00-17:00|The Python library for Process Mining: PM4Py <br/>Data lab|Via Maffi, L'EMbeDS Lab (Aula 3)|
 |6|Wed 19/02/25|  14:00-17:00|Petri nets and the Alpha Miner   <br/>Data lab    |Boyl, Aula 3|
 |7|Mon 24/02/25|  15:00-17:00|Dependency Graphs and Heuristic miner <br/>Data lab  |Via Maffi, L'EMbeDS Lab (Aula 3)|
