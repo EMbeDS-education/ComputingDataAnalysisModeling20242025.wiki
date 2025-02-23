@@ -106,10 +106,13 @@ Images, CSV files and other files necessary in some of the notebooks
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_03pm4py.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_03pm4py.ipynb)
 
-###  Classes 6: The Alpha miner
+###  Class 6: Petri nets and the Alpha miner
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_04PetriNets_AlphaMiner.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_04PetriNets_AlphaMiner.ipynb)
 
+###  Class 7: Dependency graphs and Heuristic miner
+  - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/raw/main/PDAI/jupyter/jupyterNotebooks/M2PM_05DependencyGraphs_HeuristicMiner.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/PDAI/jupyter/jupyterNotebooks/M2PM_05DependencyGraphs_HeuristicMiner.ipynb)
 
 
 ---
