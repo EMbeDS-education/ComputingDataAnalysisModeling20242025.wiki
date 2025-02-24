@@ -15,7 +15,7 @@ Please use the right-sidebar to navigate the pages of interest.
 - P. Ferragina. [Pearls of Algorithm Engineering](https://www.cambridge.org/core/books/pearls-of-algorithm-engineering/95061352D7263CCCBD4F243018236EB2). Cambridge University Press, 2023. [see [errata corrige](https://docs.google.com/document/d/1FhZ6HbhOxulCDzuAaGdUN8zEkTQbeCO3jJlOFklB6gM)]
 - Slides and other support materials for this course will be made available through this repository.
 
-**Topics of the lectures**: This is a tentative schedule of the topics, just to give an idea of the course content.
+**Topics of the lectures**: 
 
 - Topic 1 (Introduction) [MRS: Chap 1, and Sect. 2.3-2.4]: 
   - Modern IR, not just search engines! Web search engine's structure.
