@@ -17,7 +17,7 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Topics of the lectures**: 
 
-- Topic 1 (Introduction) [MRS: Chap 1, and Sect. 2.3-2.4]: 
+- Topic 1 (Introduction, [slides](https://www.dropbox.com/scl/fi/04a59u49d5idzrvo0i5ug/Topic-1.ppsx?rlkey=065bxpt9v3f2xyl726algavcl&dl=0)) [MRS: Chap 1, and Sect. 2.3-2.4]: 
   - Modern IR, not just search engines! 
   - Web search engine's structure.
   - A history lasting 30 years: from Altavista to ChatGPT and Perplexity. 
