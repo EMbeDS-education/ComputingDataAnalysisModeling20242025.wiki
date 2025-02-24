@@ -18,25 +18,25 @@ Please use the right-sidebar to navigate the pages of interest.
 **Topics of the lectures**: This is a tentative schedule of the topics, just to give an idea of the course content.
 
 - Topic 1 (Introduction) [MRS: Chap 1, and Sect. 2.3-2.4]: 
-  - Modern IR, not just search engines! Web search engine's structure. 
-  - The Inverted List (IL): dictionary + postings. 
-  - The boolean retrieval model. How to implement AND, OR, NOT queries, skip pointers, and time complexities. 
-  - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.
+  - Modern IR, not just search engines! Web search engine's structure.
+  - A history lasting 30 years: from Altavista to ChatGPT and Perplexity. 
 
-- Topic 2 (Storage) [F: Chap 11, Sect 5.3, 19.6]: 
+- Topic 2 (Parsing) [MRS: Sect 2.1, 2.2, 5.1, 19.2] 
+  - Sketch of crawling: properties of the Web graph (a note on the Bloom Filter).
+  - Sketch of document parsing: tokenization, normalization, lemmatization, stemming, thesauri. 
+  - The Zipf, Heaps, and Luhn laws.
+
+- Topic 3 (Storage) [F: Chap 11, Sect 5.3, 19.6]: 
   - Posting list compression and its codes: gamma, variable bytes (t-nibble), PForDelta, Elias-Fano.
   - Document compression: a sketch on gzip for individual docs and group of docs.
   - Document deduplication (exact or approximate): Classic versus Locality-sensitive hashing (LSH).
   - LSH: basics, hamming distance (proof of the probability bounds), shingling & Jaccard similarity (min-hashing), Cosine similarity.
   - LSH: use in offline and online settings. 
 
-- Topic 3 (Parsing) [MRS: Sect 2.1, 2.2, 5.1, 19.2] 
-  - Sketch of crawling: properties of the Web graph (a note on the Bloom Filter).
-  - Sketch of document parsing: tokenization, normalization, lemmatization, stemming, thesauri. 
-  - The Zipf, Heaps, and Luhn laws.
-
 - Topic 4 (Indexing) [MRS: Chap 3 and Sect 5.2] 
-  - Exact search over the dictionary: hashing. Prefix search: compacted trie, front coding, 2-level indexing.
+  - The Inverted List (IL): dictionary + postings. 
+  - The boolean retrieval model. How to implement AND, OR, NOT queries, skip pointers, and time complexities. 
+  - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.  - Exact search over the dictionary: hashing. Prefix search: compacted trie, front coding, 2-level indexing.
   - Approximate search over the dictionary: via overlap measure with k-gram index. 
   - Wild-card queries: Permuterm. 
 
