@@ -18,7 +18,8 @@ Please use the right-sidebar to navigate the pages of interest.
 **Topics of the lectures**: 
 
 - Topic 1 (Introduction) [MRS: Chap 1, and Sect. 2.3-2.4]: 
-  - Modern IR, not just search engines! Web search engine's structure.
+  - Modern IR, not just search engines! 
+  - Web search engine's structure.
   - A history lasting 30 years: from Altavista to ChatGPT and Perplexity. 
 
 - Topic 2 (Parsing) [MRS: Sect 2.1, 2.2, 5.1, 19.2] 
