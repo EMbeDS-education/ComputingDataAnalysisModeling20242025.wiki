@@ -22,7 +22,7 @@ Please use the right-sidebar to navigate the pages of interest.
   - Web search engine's structure.
   - A history lasting 30 years: from Altavista to ChatGPT and Perplexity. 
 
-- Topic 2 (Parsing, [slide](https://www.dropbox.com/scl/fi/ggl8v3vxot5h225wjr0eg/Topic-2.ppsx?rlkey=d9iqd1pee2ujbjynrh82y2qu0&dl=0)) [MRS: Sect 2.1, 2.2, 5.1, 19.2] 
+- Topic 2 (Parsing, [slides](https://www.dropbox.com/scl/fi/ggl8v3vxot5h225wjr0eg/Topic-2.ppsx?rlkey=d9iqd1pee2ujbjynrh82y2qu0&dl=0)) [MRS: Sect 2.1, 2.2, 5.1, 19.2] 
   - Sketch of crawling: properties of the Web graph (a note on the Bloom Filter).
   - Sketch of document parsing: tokenization, normalization, lemmatization, stemming, thesauri. 
   - The Zipf, Heaps, and Luhn laws.
