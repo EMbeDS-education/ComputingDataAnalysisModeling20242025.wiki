@@ -29,7 +29,7 @@ Please use the right-sidebar to navigate the pages of interest.
 
 - Topic 3 (Storage) [F: Chap 11, Sect 5.3, 19.6]: 
   - Document deduplication (exact or approximate): Classic versus Locality-sensitive hashing (LSH).
-  - LSH: basics, hamming distance (proof of the probability bounds), shingling & Jaccard similarity (min-hashing), Cosine similarity.
+  - LSH: basics, shingling & Jaccard similarity (min-hashing, with proof), hamming distance (proof of the probability bounds), cosine similarity.
   - LSH: use in offline and online settings. 
   - Posting list compression and its codes: gamma, variable bytes (t-nibble), PForDelta, Elias-Fano.
   - Document compression: a sketch on gzip for individual docs and group of docs.
