@@ -27,7 +27,7 @@ Please use the right-sidebar to navigate the pages of interest.
   - Sketch of document parsing: tokenization, normalization, lemmatization, stemming, thesauri. 
   - The Zipf, Heaps, and Luhn laws.
 
-- Topic 3 (Storage) [F: Chap 11, Sect 5.3, 19.6]: 
+- Topic 3 (Storage, [slides LSH](https://www.dropbox.com/scl/fi/ytl65t0u19wsnfo9iy1om/Topic3.ppsx?rlkey=cpqmpemkrcobtpu06wkbxbblo&dl=0)) [F: Chap 11, Sect 5.3, 19.6]: 
   - Document deduplication (exact or approximate): Classic versus Locality-sensitive hashing (LSH).
   - LSH: basics, shingling & Jaccard similarity (min-hashing, with proof), hamming distance (proof of the probability bounds), cosine similarity.
   - LSH: use in offline and online settings. 
