@@ -4,9 +4,9 @@ Please use the right-sidebar to navigate the pages of interest.
  
 **Language**: English
 
-**Duration**: 20h, January-May 2025.
+**Duration**: 20h, February-March 2025.
 
-**Room**: TBD (Lectures are held in presence)
+**Room**: TBD (Lectures are held in person)
 
 **Description**:  The goal of this course is to introduce with a light technical, yet rigorous, educational approach the main methodologies, algorithms, and AI techniques that underlie the design of modern search engines and, in general, Information Retrieval systems. The lectures will be structured so that we will describe, study, and analyze the main components of a search engine: Crawler, Parser, Indexer, Query resolver, Query and Document annotator, and Results Ranker. We will also deal with the novel Generative AI tools and how they contribute to shaping a new search task. The structure of the lectures will also allow us to talk about text mining and text analytics in general, thus stimulating multi-disciplinary discussions that pertain to other applications, not limited to (web) search.
 
