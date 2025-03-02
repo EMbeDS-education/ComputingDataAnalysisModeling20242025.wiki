@@ -35,10 +35,11 @@ Please use the right-sidebar to navigate the pages of interest.
   - Document compression: LZ-parsing, delta-compression, compressing a group of files.
 
 - Topic 4 (Indexing) [MRS: Chap 3 and Sect 5.2] 
-  - The Inverted List (IL): dictionary + postings. 
-  - The boolean retrieval model. How to implement AND, OR, NOT queries, skip pointers, and time complexities. 
-  - The IL with positional information: solving phrase queries and proximity queries. Zone indexes
-  - Exact search over the dictionary: hashing. Prefix search: compacted trie, front coding, 2-level indexing.
+  - The Inverted List (IL): dictionary + postings, building the IL. 
+  - The boolean retrieval model. How to implement AND, OR, NOT queries, skip pointers. 
+  - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.
+  - Exact search over the dictionary: hashing. 
+  - Prefix search: compacted trie, front coding, 2-level indexing.
   - Approximate search over the dictionary: via overlap measure with k-gram index. 
   - Wild-card queries: Permuterm. 
 
