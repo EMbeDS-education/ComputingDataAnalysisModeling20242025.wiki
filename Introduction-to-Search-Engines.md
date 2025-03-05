@@ -38,10 +38,7 @@ Please use the right-sidebar to navigate the pages of interest.
   - The Inverted List (IL): dictionary + postings, building the IL. 
   - The boolean retrieval model. How to implement AND, OR, NOT queries, skip pointers. 
   - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.
-  - Exact search over the dictionary: hashing. 
-  - Prefix search: compacted trie, front coding, 2-level indexing. Auto-completion.
-  - _Approximate search over the dictionary: via overlap measure with k-gram index. _
-  _- Wild-card queries: Permuterm. _
+  - _Sketch of how to search over the dictionary_
 
 - Topic 5 (Content-based Ranking) [sect 6.2, 6.3, 7.1, 8.1, 9.1]
   - Text-based ranking: tf-idf.
