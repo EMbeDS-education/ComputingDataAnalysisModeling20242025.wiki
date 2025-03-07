@@ -55,5 +55,28 @@ Please use the right-sidebar to navigate the pages of interest.
   - Hands-on on [Elastic Search](https://www.elastic.co/) versus [Weaviate](https://weaviate.io/)
 
 
+**Possible projects**:
+
+- Project #1 (software):
+  - two groups of files: [java dataset](https://www.dropbox.com/scl/fi/986l4xzxy87bvwgmto3kb/Java.zip?rlkey=asapn6lijpa8i94i3jraxtfkw&dl=0) and [Python dataset](https://www.dropbox.com/scl/fi/frmw43hoakmc88wer8g4h/Python.zip?rlkey=2a42oszufc7q6cu737h22zcz6&dl=0)
+  - [Our paper on SWH compression](https://www.dropbox.com/scl/fi/1tblokfkmx17bpwszl2uu/_JSS__On_compressing_large_source_code_datasets-submission-2-paper.pdf?rlkey=aezg4ole8ddgk0a4fvcr31w89&dl=0)
+  - Browse the literature to find similarity measures for files other than the ones in my paper. See also this [paper](https://www.dropbox.com/scl/fi/9wm6mrwue0k7b418l4fxz/Clustering-labeled-graph.pdf?rlkey=8ee32gaalr7d20v66nm7zyxya&dl=0).
+  - Play a bit with reordering those file collections using fingerprint-orderings, or graph-based ideas
+
+- Project #2 (journal club):
+  - Group of [papers](https://www.dropbox.com/scl/fi/vkrfh66romo9128px51h8/1.-Indexing-sparse-dense-vectors.zip?rlkey=w1zbvrqt0i2gfduukdl4khul5&dl=0) that explain how to implement Vector DBs, and which are the open problems.
+
+- Project #3 (journal club):
+  - A key step in vector DBs is compute the embeddings and evaluate their [similarity](https://www.dropbox.com/scl/fi/lztximrwoxzwn5krlj6vb/Deep_Learning_Approaches_for_Similarity_Computation_A_Survey.pdf?rlkey=9h7vif25fzf4mccdnfvnq5fvf&dl=0). This survey is a good starting point to make a presentation on this subject, and indicate some open problems.  
+
+- Project #4 (journal club):
+  - A new approach to Hybrid AI is given by Retrieval Augmented Generation, which now consists of several variants.
+  - This topic may consist of various talks.
+  - Look at this [post](https://www.linkedin.com/posts/weaviate-io_struggling-to-keep-up-with-new-rag-variants-activity-7272294342122192896-iMs1) on LinkedIn or this [simple document](https://www.dropbox.com/scl/fi/rwzeofkjhz467afhv0asw/Weaviate-Agentic-Architectures-ebook.pdf?rlkey=yz2vujv1jva9jbkio0z6eanzc) by Weaviate.
+  - In this topic are included the Reasoners, like [co-Scientist](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/).
+
+ 
+
+
 
 
