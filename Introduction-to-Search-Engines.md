@@ -34,13 +34,13 @@ Please use the right-sidebar to navigate the pages of interest.
   - Posting list compression and its codes: gamma, variable bytes (t-nibble), Elias-Fano.
   - Document compression: LZ-parsing, delta-compression, compressing a group of files.
 
-- Topic 4 (Indexing, [slides](https://www.dropbox.com/scl/fi/k91uxxmunjn9spx6a6jw8/topics-4.ppsx?rlkey=ih9kv9vkeqswvvcr84nhohbvb&dl=0)) [MRS: Chap 3 and Sect 5.2] 
+- Topic 4 (Indexing) [MRS: Chap 3 and Sect 5.2] 
   - The Inverted List (IL): dictionary + postings, building the IL. 
   - The boolean retrieval model. How to implement AND, OR, NOT queries, skip pointers. 
   - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.
   - _Sketch of how to search over the dictionary_
 
-- Topic 5 (Content-based Ranking) [sect 6.2, 6.3, 7.1, 8.1, 9.1]
+- Topic 5 (Content-based Ranking, [slides](https://www.dropbox.com/scl/fi/k91uxxmunjn9spx6a6jw8/topics-4.ppsx?rlkey=ih9kv9vkeqswvvcr84nhohbvb&dl=0)) [sect 6.2, 6.3, 7.1, 8.1, 9.1]
   - Text-based ranking: tf-idf.
   - Vector space model and cosine similarity doc-doc and query-doc. Sketch of fast top-k retrieval (high idf, clustering).
   - Performance measures: precision, recall, F1, DCG, and NDCG. 
