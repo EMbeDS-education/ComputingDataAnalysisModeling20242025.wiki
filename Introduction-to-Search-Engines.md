@@ -27,14 +27,14 @@ Please use the right-sidebar to navigate the pages of interest.
   - Sketch of document parsing: tokenization, normalization, lemmatization, stemming, thesauri. 
   - The Zipf, Heaps, and Luhn laws.
 
-- Topic 3 (Storage, [slides LSH](https://www.dropbox.com/scl/fi/ytl65t0u19wsnfo9iy1om/Topic3.ppsx?rlkey=cpqmpemkrcobtpu06wkbxbblo&dl=0), [slides IL and docs](https://www.dropbox.com/scl/fi/88hbe1j4h4du06hv7xzvl/topic-4.ppsx?rlkey=tadm74r5lsxaiqd1a7epu86ts&dl=0)) [F: Chap 11, Sect 5.3, 19.6]: 
+- Topic 3 (Storage, [slides LSH](https://www.dropbox.com/scl/fi/ytl65t0u19wsnfo9iy1om/Topic-3a.ppsx?rlkey=cpqmpemkrcobtpu06wkbxbblo&dl=0), [slides IL and docs](https://www.dropbox.com/scl/fi/88hbe1j4h4du06hv7xzvl/topic-3b.ppsx?rlkey=tadm74r5lsxaiqd1a7epu86ts&dl=0)) [F: Chap 11, Sect 5.3, 19.6]: 
   - Document deduplication (exact or approximate): Classic versus Locality-sensitive hashing (LSH).
   - LSH: basics, shingling & Jaccard similarity (min-hashing, with proof), hamming distance (proof of the probability bounds), cosine similarity.
   - LSH: use in offline and online settings. 
   - Posting list compression and its codes: gamma, variable bytes (t-nibble), Elias-Fano.
   - Document compression: LZ-parsing, delta-compression, compressing a group of files.
 
-- Topic 4 (Indexing) [MRS: Chap 3 and Sect 5.2] 
+- Topic 4 (Indexing, [slides](https://www.dropbox.com/scl/fi/k91uxxmunjn9spx6a6jw8/topics-4.ppsx?rlkey=ih9kv9vkeqswvvcr84nhohbvb&dl=0)) [MRS: Chap 3 and Sect 5.2] 
   - The Inverted List (IL): dictionary + postings, building the IL. 
   - The boolean retrieval model. How to implement AND, OR, NOT queries, skip pointers. 
   - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.
