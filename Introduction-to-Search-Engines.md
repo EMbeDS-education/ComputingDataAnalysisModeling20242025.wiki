@@ -49,8 +49,8 @@ Please use the right-sidebar to navigate the pages of interest.
   - Random Walks. Link-based ranking: PageRank.
   - Topic-specific PageRank. Personalized PageRank.  
   
-- Topics 7 (Advanced topics):
-  - Entity linking and Knowledge graphs ([Tagme and other tools](https://sobigdata.d4science.org/web/tagme/service-overview))
+- Topics 7 (Advanced topics, [slide annotators](.), [slide GenAI](.)):
+  - Entity linking and Knowledge graphs ([Tagme and other tools](https://sobigdata.d4science.org/web/tagme/service-overview), [Python hands-on](https://colab.research.google.com/drive/1Gg4Wwfg5JK3A0baB2_TikGR97X2xOwE-))
   - Generative AI and [Retrieval Augmented Generation (RAG)](https://www.linkedin.com/posts/weaviate-io_struggling-to-keep-up-with-new-rag-variants-activity-7272294342122192896-iMs1/): definition, features, components.
   - Hands-on on [Elastic Search](https://www.elastic.co/) versus [Weaviate](https://weaviate.io/)
 
