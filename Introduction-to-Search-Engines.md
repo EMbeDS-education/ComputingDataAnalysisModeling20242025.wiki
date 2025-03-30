@@ -45,11 +45,11 @@ Please use the right-sidebar to navigate the pages of interest.
   - Vector space model and cosine similarity doc-doc and query-doc. Sketch of fast top-k retrieval (high idf, clustering).
   - Performance measures: precision, recall, F1, DCG, and NDCG. 
 
-- Topic 6 (Network-based ranking, [slides](https://www.dropbox.com/scl/fi/qxr5ies0h9rxvjdqe5nk0/topic-5.ppsx?rlkey=gyvf363ynami3jiyvpai0y6no&dl=0)) [Chap 21].
+- Topic 6 (Network-based ranking, [slides](https://www.dropbox.com/scl/fi/qxr5ies0h9rxvjdqe5nk0/topic-6.ppsx?rlkey=gyvf363ynami3jiyvpai0y6no&dl=0)) [Chap 21].
   - Random Walks. Link-based ranking: PageRank.
   - Topic-specific PageRank. Personalized PageRank.  
   
-- Topics 7 (Advanced topics, [slide annotators](https://www.dropbox.com/scl/fi/26qyogc7rc7bql151ju3a/Topic-6.ppsx?rlkey=crsljbpvi1le0osqpvpjhx54v&dl=0), [slide GenAI](.)):
+- Topics 7 (Advanced topics, [slide annotators](https://www.dropbox.com/scl/fi/26qyogc7rc7bql151ju3a/Topic-7a.ppsx?rlkey=crsljbpvi1le0osqpvpjhx54v&dl=0), [slide GenAI](https://www.dropbox.com/scl/fi/vdfqpquvvwg5t81paizym/Topic-7b.ppsx?rlkey=53csodfinzs98dj97jdo0gjq7&dl=0)):
   - Entity linking and Knowledge graphs ([Tagme and other tools](https://sobigdata.d4science.org/web/tagme/service-overview), [Python hands-on](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ISE/tagme.ipynb))
   - Generative AI and [Retrieval Augmented Generation (RAG)](https://www.linkedin.com/posts/weaviate-io_struggling-to-keep-up-with-new-rag-variants-activity-7272294342122192896-iMs1/): definition, features, components.
   - Hands-on on [Weaviate](https://weaviate.io/): text-based and embedding-based search ([Python code](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ISE/SearchEngineWeaviate.ipynb)).
