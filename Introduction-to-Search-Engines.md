@@ -40,7 +40,7 @@ Please use the right-sidebar to navigate the pages of interest.
   - The IL with positional information: solving phrase queries and proximity queries. Zone indexes.
   - _Sketch of how to search over the dictionary_
 
-- Topic 5 (Content-based Ranking, [slides](https://www.dropbox.com/scl/fi/k91uxxmunjn9spx6a6jw8/topic-4.ppsx?rlkey=ih9kv9vkeqswvvcr84nhohbvb&dl=0)) [sect 6.2, 6.3, 7.1, 8.1, 9.1]
+- Topic 5 (Content-based Ranking, [slides](https://www.dropbox.com/scl/fi/k91uxxmunjn9spx6a6jw8/topic-4-5.ppsx?rlkey=ih9kv9vkeqswvvcr84nhohbvb&dl=0)) [sect 6.2, 6.3, 7.1, 8.1, 9.1]
   - Text-based ranking: tf-idf.
   - Vector space model and cosine similarity doc-doc and query-doc. Sketch of fast top-k retrieval (high idf, clustering).
   - Performance measures: precision, recall, F1, DCG, and NDCG. 
