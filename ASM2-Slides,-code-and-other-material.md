@@ -3,30 +3,33 @@
 * [Introduction to Applied Statistical Modelling 2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Statistics_introduction.pdf): General information about the course, final exam, and introduction to time-to-event data and approaches for their description
 
 ### Class 2: 
-* [Slides on non-parametric Cox modeld](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Linear%20Regressionxx.pdf)
-
+* [Analysis of time-to-event data] (https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Linear%20Regressionxx.pdf)
 * Exercise on R: 
-    * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
-    * [Walmart Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/Walmart_Sales.csv) - [Walmart columns description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/Walmart_col_description.pdf)
-    * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/EX_1_2_Linear_regression.R)
-: Commented R file to perform complete Linear Regression Analysis on the Walmart database. | [Final Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_regression_walmart.R)
+    * [Description of time-to-event data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_Regression_ToolkitXX.pdf)
+ * [Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/47589f290cb2145fdbfea7889f298a89135a2a7d/ASM/Walmart_Salesxx.csv
 
 ### Class 3: 
-* [Slides on Parametric models for time-to-event data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/3-GLMxx.pdf)
-
+* [Slides on non-parametric Cox model](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Linear%20Regressionxx.pdf)
 * Exercise on R: 
-    * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_GLM_Toolkit_1.pdf) | [R-Studio file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Ex_LogitProbit.R)
-    * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/balanced_spotify_data.csv) - [Spotify Database description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_doc.pdf): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/spotify_data.csv)
-    * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Ex_LogitProbit.R)
-: Commented R file to perform complete Logit, Probit, Ordinal Logit, and Multinomial Logit Analysis on different databases.
+    * [Cox regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_Regression_Toolkitxx.pdf)
+    * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/EX_1_2_Linear_regressionxx.R)
+: Commented R file to perform Cox regression | [Final Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_regression_walmartxx.R)
 
 ### Class 4: 
-* [Slides on Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/5_ordinalogitxx.pdf)
-
+* [Slides on Parametric models for time-to-event data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/5_ordinalogitxx.pdf)
 * Exercise on R: 
-    * GLM Toolkit - 1: Reference and assignment on Ordinal Logit are the same of GLM Toolkit 1 (Class 3-4)
+    * [Parametric models for time-to-event data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_Regression_Toolkitxx.pdf)
+    * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/EX_1_2_Linear_regressionxx.R)
+: Commented R file to perform Parametric survival regression | [Final Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_regression_walmartxx.R)
+
+### Class 5: 
+* [Slides on Models for competing risk analysis](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/5_ordinalogitxx.pdf)
+* Exercise on R: 
+    * [Competing risk models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_Regression_Toolkitxx.pdf)
+    * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/EX_1_2_Linear_regressionxx.R)
+: Commented R file to perform Competing risk analysis | [Final Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_regression_walmartxx.R)
 
 
 
 ### Toolkit Database
-* At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Datasets), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam.
+* At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Datasetsxx), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam.
