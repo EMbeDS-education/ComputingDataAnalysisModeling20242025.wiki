@@ -1,6 +1,6 @@
 ##TO BE UPDATED##
 ### Class 1: Introduction
-* [Introduction to Applied Statistical Modelling 2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Statistics_introduction.pdf): General information about the course, final exam, and introduction to time-to-event data and approaches for their description
+* [Introduction to Applied Statistical Modelling 2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/ASM2/ASM2_Lecture1.pdf): General information about the course, final exam, and introduction to time-to-event data and approaches for their description
 
 ### Class 2: 
 * [Analysis of time-to-event data] (https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/2_Linear%20Regressionxx.pdf)
