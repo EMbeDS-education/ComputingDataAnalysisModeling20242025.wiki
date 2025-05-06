@@ -24,3 +24,5 @@ This page collects the datasets used by one or more courses.
 - [Life Expectation - Multinomial logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/multinomial_logit_nation.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/multinomial_nation_doc.pdf)
 
 - [Family Income Phil.](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/Fam_Income_Exp.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/Fam_Income_Doc.pdf)
+
+- [Addicts dataset - Survival](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/addicts.dta) 
