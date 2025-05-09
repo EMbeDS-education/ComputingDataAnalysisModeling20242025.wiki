@@ -62,7 +62,7 @@ _Note_: Materials for each Practicum may be updated and re-uploaded prior to the
 
 1. Group: Lanza, Gallo, Florea, Cialdea (Allievi SSSA). Modules 1 and 2. [Predicting mortgage default](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/lanza_gallo_florea_cialdea.pdf).
 2. Group: Cini, Di Lisio, Di Santolo (Allievi SSSA). Modules 1 and 2. [From missing data to model performance: a full pipeline for diabetes classification in Pima indian females](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/cini_dilisio_disantolo.pdf).
-3. Group: Emer, Porcedda (PhD AI for Society). Modules 1 and 2. [Will your paper get accepted?](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/emer_porcedda.pdf).
+3. Group: Emer, Porcedda (PhD AI for Society). Modules 1 and 2. [Will your paper get accepted?](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/emer_porcedda.pdf)
 4. Group: Domenichelli (PhD AI for Society). Modules 1 and 2. [Everything, everywhere, all at once: how order shapes the embedding space](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/projects/domenichelli.pdf).
 
 **Instructions for Oral Presentations**
