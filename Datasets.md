@@ -26,3 +26,4 @@ This page collects the datasets used by one or more courses.
 - [Family Income Phil.](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/Fam_Income_Exp.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/Fam_Income_Doc.pdf)
 
 - [Addicts dataset - Survival](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/addicts.dta) 
+- [GGS dataset - Survival](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/GGS_teaching_dataset_advanced_V2.dta) 
