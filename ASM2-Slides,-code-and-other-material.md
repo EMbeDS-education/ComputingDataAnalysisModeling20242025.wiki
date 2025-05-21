@@ -9,7 +9,7 @@
  * [Database for exercise](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/ASM2/addicts.dta)
 * [Database for the assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/ASM2/GGS_teaching_dataset_advanced_V2.dta)
 ### Class 3: Regression models for survival data 
-* [Survival regression models and the semi-parametric Cox proportional hazard model](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/Lecture3.pdf)
+* [Survival regression models and the semi-parametric Cox proportional hazard model](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/ASM2_Lecture3.pdf)
 * Exercise on R: 
     * [Sample for Cox regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/Lecture3.R)
     
