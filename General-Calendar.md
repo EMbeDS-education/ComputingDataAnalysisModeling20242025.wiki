@@ -40,7 +40,7 @@ __ASM Calendar:__
 
 
 ASM2: Applied Statistical Modeling 2. Valentina Lorenzoni, 10h
-- Second semester: 16.04.2025 - 27.05.2025, 10h (lectures and practicum), 5 weeks.
+- Second semester: 16.04.2025 - 12.06.2025, 10h (lectures and practicum), 5 weeks.
 
 __ASM2 Calendar:__
 
@@ -48,9 +48,8 @@ __ASM2 Calendar:__
 |--------|--------|------------------------------------------------------------------------------|--------------------|
 | 16/04  | 16-18  | Introduction to the course and to time-to-event data                          | Boyl, Aula 1   |
 | 7/05  | 16-18  | Analysis of time to event data                                      | Boyl, Aula Talento all'opera    |
-| 13/05  | 16-18  | Non-parametric Cox regression model                                           | Boyl, Aula 1      |
-| 20/05  | 16-18  | Parametric regression models for time-to-event data                           | Boyl, Aula 1   |
-| 27/05  | 16-18  | Competing risks analysis                                                     | Boyl, Aula 1    |
+| 21/05  | 9-13  | Non-parametric Cox regression model                                           | Toscanelli, Sala Riunioni   |
+| 12/06  | 16-18  | Extending the Cox model and Competing risks analysis                                                     | Boyl, Aula 1    |
 
 
 ## __PDAI__
