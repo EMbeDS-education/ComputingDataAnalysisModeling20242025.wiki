@@ -11,24 +11,15 @@
 ### Class 3: Regression models for survival data 
 * [Survival regression models and the semi-parametric Cox proportional hazard model](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/ASM2_Lecture3.pdf)
 * Exercise on R: 
-    * [Sample for Cox regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/Lecture3.R)
+    * [Sample code for Cox regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/Lecture3.R)
     
 
-<!-- ### Class 4: 
-* [Slides on Parametric models for time-to-event data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/5_ordinalogitxx.pdf)
+### Class 4: 
+* [Slides on "extensions" of the Cox model and competing risk-analysis](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/ASM2_Lecture3.pdf)
 * Exercise on R: 
-    * [Parametric models for time-to-event data](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_Regression_Toolkitxx.pdf)
-    * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/EX_1_2_Linear_regressionxx.R)
-: Commented R file to perform Parametric survival regression | [Final Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_regression_walmartxx.R) -->
-
-<!-- ### Class 5: 
-* [Slides on Models for competing risk analysis](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/5_ordinalogitxx.pdf)
-* Exercise on R: 
-    * [Competing risk models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_Regression_Toolkitxx.pdf)
-    * [Assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM/EX_1_2_Linear_regressionxx.R)
-: Commented R file to perform Competing risk analysis | [Final Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM/1_Linear_regression_walmartxx.R) -->
+    * [Sample code for further model check in Cox regression, stratified Cox model, competing risk analysis](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/ASM2/Lecture4.R)
+    * [Further reading and examples on competing risk analysis](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/dd7d97a9f21940b95aa1b6c26b1a5b539f91f7bc/ASM2/scrucca2010_CompetingRisk.pdf)
 
 
-
-<!-- ### Toolkit Database
-* At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Datasetsxx), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam. -->
+ ### Database
+* At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/wiki/Datasets), you will find all the databases covered in the different lectures. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam. 
