@@ -82,10 +82,10 @@ _Some parameters_:
 ### Written Reports 
 ### Due date: Mon May 19, 2025 
 
-1. Group: Lanza, Gallo, Florea, Cialdea (Allievi SSSA). Modules 1 and 2. [Machine Learning for mortgage defaults: can we succeed where banks failed?](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/lanza_gallo_florea_cialdea_wr.pdf).
-2. Group: Cini, Di Lisio, Di Santolo (Allievi SSSA). Modules 1 and 2. [From missing data to model performance: a full pipeline for diabetes classification in Pima indian females](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/cini_dilisio_disantolo_wr.pdf).
-3. Group: Emer, Porcedda (PhD AI for Society). Modules 1 and 2. [Will your paper get accepted? Predicting NeurIPS submission success](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/emer_porcedda_wr.pdf)
-4. Group: Domenichelli (PhD AI for Society). Modules 1 and 2. [Everything, everywhere, all at once: how learning order shapes the embedding space](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/domenichelli_wr.pdf).
+1. Group: Lanza, Gallo, Florea, Cialdea (Allievi SSSA). Modules 1 and 2. [Machine Learning for mortgage defaults: can we succeed where banks failed?](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_lanza_gallo_florea_cialdea.pdf).
+2. Group: Cini, Di Lisio, Di Santolo (Allievi SSSA). Modules 1 and 2. [From missing data to model performance: a full pipeline for diabetes classification in Pima indian females](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_cini_dilisio_disantolo.pdf).
+3. Group: Emer, Porcedda (PhD AI for Society). Modules 1 and 2. [Will your paper get accepted? Predicting NeurIPS submission success](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_emer_porcedda.pdf)
+4. Group: Domenichelli (PhD AI for Society). Modules 1 and 2. [Everything, everywhere, all at once: how learning order shapes the embedding space](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20242025/blob/main/SLLD/reports/report_domenichelli.pdf).
 
 **Instructions for Written Reports**
 
